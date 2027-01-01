@@ -1,806 +1,802 @@
-Sebastian Aho|CAR|C|20|C+ A A S A+ C- C|783|325|422|1
-Jackson Blake|CAR|R|53|D C+ B A B D C|189|48|65|1
-William Carrier|CAR|L|28|B F D- B C- B C|553|70|81|0
-Nicolas Deslauriers|CAR|L|44|F D- F D F B+ C|722|56|54|0
-Nikolaj Ehlers|CAR|L|27|A A- B+ A+ A F C|779|257|356|1
-Taylor Hall|CAR|L|71|A- B B A- B+ B C|1007|306|495|0
-Mark Jankowski|CAR|L|77|D+ C C B+ F B C|505|90|69|0
-Seth Jarvis|CAR|R|24|A A- A S A- F C|391|130|163|1
-Jesperi Kotkaniemi|CAR|C|82|D- D- D B+ C A- C|540|83|131|0
-Jordan Martinook|CAR|L|48|B- D+ D A C- B- C|824|112|163|0
-Eric Robinson|CAR|L|50|A C- D+ B+ D- B C|481|70|83|0
-Jordan Staal|CAR|C|11|B B+ B A C+ A- C|1416|319|432|1
-Logan Stankoven|CAR|C|22|C- B- B- A B- F C|209|52|68|0
-Andrei Svechnikov|CAR|R|37|A- A A A+ A- B+ C|584|195|263|1
-Jalen Chatfield|CAR|D|5|B+ B B- C A-|362|26|56|1
-Shayne Gostisbehere|CAR|D|4|D+ A D F B+|771|120|363|0
-K'Andre Miller|CAR|D|19|A+ B+ B A- A|466|45|132|1
-Alexander Nikishin|CAR|D|21|B A A- B+ B+|89|14|25|0
-Jaccob Slavin|CAR|D|74|C- B+ C B- A+|811|58|256|1
+Sebastian Aho|CAR|C|20|C+ A A S A+ C- C|796|331|433|1
+Jackson Blake|CAR|R|53|D C+ B A+ B D C|202|54|74|1
+William Carrier|CAR|L|28|B D- D B C- B+ C|566|74|81|0
+Nicolas Deslauriers|CAR|L|44|F D- F D F B+ C|726|56|54|0
+Nikolaj Ehlers|CAR|L|27|A A- B+ A+ A F C|788|259|361|1
+Taylor Hall|CAR|L|71|A- B B A- B+ B C|1020|309|501|0
+Mark Jankowski|CAR|L|77|D+ C C B F B C|518|90|70|0
+Seth Jarvis|CAR|R|24|A A- A S A- F C|404|138|169|1
+Jesperi Kotkaniemi|CAR|C|82|D- D- D B+ C A- C|543|83|132|0
+Jordan Martinook|CAR|L|48|B- D+ D A C- B- C|837|116|167|0
+Eric Robinson|CAR|L|50|A C- C- B+ D- B C|493|73|85|0
+Jordan Staal|CAR|C|11|B B B A C+ A- C|1429|321|435|0
+Logan Stankoven|CAR|C|22|C- B- B- A B- F C|222|56|75|1
+Andrei Svechnikov|CAR|R|37|A- A A A+ A- B+ C|595|199|268|1
+Jalen Chatfield|CAR|D|5|B+ B C+ C A|375|27|62|1
+Shayne Gostisbehere|CAR|D|4|D+ A D F B+|784|123|368|0
+K'Andre Miller|CAR|D|19|A+ B+ B B+ A|479|48|137|1
+Alexander Nikishin|CAR|D|21|B A A- B+ B+|102|15|27|0
+Jaccob Slavin|CAR|D|74|C- B+ C B- S|824|60|259|1
 Juuso Välimäki|CAR|D|8|F D C- C C+|281|14|62|0
-Sean Walker|CAR|D|26|B A- D+ D- B|503|46|111|1
-Brandon Bussi|CAR|G|32|C C- C- C C|50|0.897|38|1
-Pyotr Kochetkov|CAR|G|52|C+ C- C+ B- C+|141|0.905|85|0
-Matt Boldy|MIN|L|12|C S A+ A+ A B B|391|159|205|1
-Bobby Brink|MIN|R|10|A- C B- C B- F C|244|42|70|0
-Blake Coleman|MIN|L|20|C+ B- C+ B C- C- C|723|182|163|1
-Joel Eriksson Ek|MIN|C|14|C+ B B A B+ B+ C|644|167|211|1
-Marcus Foligno|MIN|L|17|D- C- D+ C D- A+ C|947|149|189|0
-Nick Foligno|MIN|L|71|F D D+ C+ C+ B- C|1302|253|363|0
-Ryan Hartman|MIN|R|38|C- B- B- B- C C C|755|165|192|1
-Kirill Kaprizov|MIN|L|97|C+ A+ S A+ A D+ C|427|250|275|1
-Michael McCarron|MIN|C|47|C D D- C- D- S S|410|41|49|0
-Tyler Pitlick|MIN|C|19|C- F F F D- B- C|464|58|53|0
-Maxim Shabanov|MIN|R|49|D C- C- D- B- F C|73|14|20|1
-Nico Sturm|MIN|C|78|C- D D F D- B+ C|396|51|54|0
-Yakov Trenin|MIN|C|13|A- D- D- D- D B C|486|61|64|0
-Danila Yurov|MIN|R|22|B+ B- C+ D+ D+ D+ C|101|21|18|0
-Zach Bogosian|MIN|D|24|C C+ A- A- D+|999|68|185|0
-Jonas Brodin|MIN|D|25|D+ C D C- A|945|63|227|1
-Brock Faber|MIN|D|7|A+ A- D+ D+ A|251|35|97|1
-Quinn Hughes|MIN|D|43|A A D- F A|531|74|445|1
-Matt Kiersted|MIN|D|26|D F F D- C+|66|2|8|0
-Olli Maatta|MIN|D|3|C D+ D+ C B|822|45|171|0
-David Spacek|MIN|D|82|F D+ F F D|19|0|3|0
-Jared Spurgeon|MIN|D|46|B B+ F F A-|1033|125|323|1
-Filip Gustavsson|MIN|G|32|A- B+ A A- A-|221|0.911|112|0
-Calvin Pickard|MIN|G|31|F F D D+ D-|194|0.900|75|0
-Jesper Wallstedt|MIN|G|30|A+ A A+ A A+|65|0.913|37|1
-Colton Dach|EDM|C|34|C D- D- D- D- A C|109|13|15|0
-Jason Dickinson|EDM|C|16|C+ D D- F D B- C|586|77|101|0
-Leon Draisaitl|EDM|C|29|A A+ S S A+ A- C|885|460|644|1
-Alex Formenton|EDM|L|26|A- D D D D B- C|139|25|19|0
-Trent Frederic|EDM|C|10|B- D- F F F A C|439|60|57|0
+Sean Walker|CAR|D|26|B A- D+ D- B+|516|48|114|1
+Brandon Bussi|CAR|G|32|C C C- C C|55|0.897|41|1
+Pyotr Kochetkov|CAR|G|52|C+ C- C+ B- C+|149|0.905|92|0
+Justin Brazeau|EDM|R|15|D- B- B- D D A C|174|35|30|0
+Colton Dach|EDM|C|34|C+ D- D- D- D- A C|121|15|17|0
+Jason Dickinson|EDM|C|16|C+ D D- F D B C|598|77|103|0
+Leon Draisaitl|EDM|C|29|A A+ S S A+ A- C|897|466|661|1
+Alex Formenton|EDM|L|26|A- D- D D D C+ C|151|26|21|0
+Trent Frederic|EDM|C|10|B- D- F F F A C|445|60|57|0
 Filip Hallander|EDM|C|19|C D- D D+ C- B C|33|3|5|0
-Isaac Howard|EDM|L|53|C+ D- D- F D+ D- C|44|3|5|0
 Zach Hyman|EDM|L|18|A- B+ A A+ C+ B- C|725|265|236|1
 Mattias Janmark|EDM|C|13|C+ F F F C- C+ C|680|83|138|0
-Max Jones|EDM|L|46|C- D+ D- D- F A C|318|35|34|0
-Mathieu Joseph|EDM|R|21|B- F D- D C- C- C|501|65|106|0
-Kasperi Kapanen|EDM|R|42|A- C D+ D- C- C D|598|105|150|1
-Connor McDavid|EDM|C|97|S A- S S S C+ C|824|426|858|1
-Owen Michaels|EDM|R|43|C- C D+ F D- D+ C|30|3|2|0
-Ryan Nugent-Hopkins|EDM|C|93|C+ B+ A- A- A D+ F|1047|295|522|1
-Vasily Podkolzin|EDM|R|92|A B- C+ B+ C- B C|331|59|61|1
-Matt Savoie|EDM|C|22|B C- C+ B C F C|87|18|20|0
-Evan Bouchard|EDM|D|2|B S D+ C- S|459|89|290|1
-Mattias Ekholm|EDM|D|14|B- A B+ B+ A+|994|95|320|1
-Ty Emberson|EDM|D|49|A- D- D+ C- D-|202|5|32|0
-Shakir Mukhamadullin|EDM|D|85|C C+ C+ B+ D-|107|8|16|0
-Connor Murphy|EDM|D|5|F C A- B+ D-|855|48|132|1
-Alec Regula|EDM|D|75|D+ F A- A- F|51|1|3|0
-Ryan Shea|EDM|D|6|C- D+ D- D+ B+|180|10|39|1
-Jake Walman|EDM|D|96|B+ A+ B- C D+|335|40|72|0
-Frederik Andersen|EDM|G|30|D- D D- D+ D|552|0.913|324|0
-Tristan Jarry|EDM|G|35|D D+ D- D- D-|338|0.907|176|1
-Devon Levi|EDM|G|27|C- D+ C- D+ D+|55|0.895|29|0
-Jesper Boqvist|NJD|C|70|A- D- F D D- C- C|413|57|60|0
-Jesper Bratt|NJD|L|63|B+ C+ A- A S F C|662|176|366|1
-Connor Brown|NJD|R|16|A- C B- B- C+ D- C|696|134|184|1
-Luke Evangelista|NJD|R|77|C D- C+ A- A- D C|278|50|106|1
-Cody Glass|NJD|C|12|D+ C C+ C- D B C|350|57|70|0
-Arseny Gritsyuk|NJD|R|81|B- C+ C- B+ B- C- D|94|22|29|0
-Nico Hischier|NJD|C|13|B A- A- B+ A- C C|637|210|299|1
-Jack Hughes|NJD|C|86|B- B A- A+ A+ F C|457|180|284|1
-Amadeus Lombardi|NJD|C|93|B- D- D+ D+ C+ D- C|23|0|7|0
-Anthony Mantha|NJD|R|39|B A+ A- B- B- A+ C|605|184|193|0
-Timo Meier|NJD|R|28|C+ B+ B- B C+ B+ C|726|250|245|1
-Stefan Noesen|NJD|R|11|F D D+ D D+ B- C|495|86|94|0
-Evan Rodrigues|NJD|C|17|D+ C- C- B- C+ D C|644|115|169|0
-Declan Chisholm|NJD|D|47|D C- C- C- D+|150|9|25|0
-Brenden Dillon|NJD|D|5|B D- A+ A D|1072|43|186|0
-Dougie Hamilton|NJD|D|7|D- A+ A+ A+ B|940|165|390|1
-Luke Hughes|NJD|D|43|A+ A C- C- B+|251|32|114|1
-Johnathan Kovacevic|NJD|D|8|F D- A+ A C-|271|10|45|0
-Brett Pesce|NJD|D|22|D- D C- C+ B-|762|44|189|1
-Jonas Siegenthaler|NJD|D|71|D+ F B+ B C-|477|10|79|1
-Anton Silaev|NJD|D|52|C- C- B A- C+|4|0|0|0
-Jake Allen|NJD|G|34|C C+ B+ B+ B|509|0.907|232|0
-Connor Hellebuyck|NJD|G|37|A- B+ A- B+ B+|638|0.916|356|1
-Michael Amadio|OTT|R|22|C+ C+ C A- C- C+ C|551|93|99|0
-Drake Batherson|OTT|R|19|C+ A+ A+ A A- B+ C|499|161|225|1
-Andre Burakovsky|OTT|L|95|C C- C+ D+ B B- C|782|164|257|0
-Nick Cousins|OTT|C|21|D+ D D B- D C- C|748|89|134|0
-Dylan Cozens|OTT|C|24|S B B+ B+ B+ B+ C|473|117|174|1
+Mathieu Joseph|EDM|R|21|B- F D- D+ C- C- C|513|68|108|0
+Kasperi Kapanen|EDM|R|42|A- C D+ D C- C D|610|106|152|1
+Connor McDavid|EDM|C|97|S A- S S S C+ C|836|437|872|1
+Owen Michaels|EDM|R|43|C- C D+ F F D+ C|42|5|2|0
+Ryan Nugent-Hopkins|EDM|C|93|C+ B+ A- A- A D+ F|1059|296|526|1
+Vasily Podkolzin|EDM|R|92|A B- C+ A- D+ B C|343|65|63|1
+Matt Savoie|EDM|C|22|B C- C+ B- C F C|93|18|21|0
+Evan Bouchard|EDM|D|2|B S C- C- S|471|92|302|1
+Joshua Brown|EDM|D|44|D- D+ A A+ D|301|11|24|0
+Mattias Ekholm|EDM|D|14|B- A B+ B+ A+|1006|96|323|1
+Ty Emberson|EDM|D|49|A- D- D+ C- D-|212|5|33|0
+Shakir Mukhamadullin|EDM|D|85|C C C B D-|114|8|16|0
+Connor Murphy|EDM|D|5|F C A- B+ D|867|48|134|1
+Ryan Shea|EDM|D|6|C- D D- D+ B+|192|10|42|1
+Jake Walman|EDM|D|96|B+ A B- C D+|341|40|72|0
+Frederik Andersen|EDM|G|30|D- D D- D+ D-|552|0.913|324|0
+Tristan Jarry|EDM|G|35|D+ D+ D- D- D-|341|0.907|178|0
+Devon Levi|EDM|G|27|B C+ B+ C+ B|64|0.900|37|1
+Matt Boldy|MIN|L|12|C S A+ A+ A B B|402|163|212|1
+Bobby Brink|MIN|R|10|A- C B- C B- F C|255|46|73|0
+Blake Coleman|MIN|L|20|C+ B- C+ B C- C- C|734|184|166|1
+Joel Eriksson Ek|MIN|C|14|C+ B B A B+ B+ C|655|169|213|1
+Marcus Foligno|MIN|L|17|D- C- D+ C D- A+ C|958|151|191|0
+Nick Foligno|MIN|L|71|F D D+ C+ C B- C|1312|253|364|0
+Ryan Hartman|MIN|R|38|C- B- B- B- C C C|766|169|197|1
+Kirill Kaprizov|MIN|L|97|C+ A+ S A+ A D+ C|435|253|280|1
+Rieger Lorenz|MIN|L|61|D C C D+ C C- C|7|1|1|0
+Michael McCarron|MIN|C|47|C D D- C- F S S|421|43|49|0
+Maxim Shabanov|MIN|R|49|D C- C- D- B- F C|84|18|24|1
+Nico Sturm|MIN|C|78|C- D D F D- B+ C|406|51|55|0
+Yakov Trenin|MIN|C|13|A- D D- D- D B C|487|61|64|0
+Danila Yurov|MIN|R|22|B+ B- C+ D+ D+ D+ C|108|21|20|0
+Zach Bogosian|MIN|D|24|C C+ A- A- D|1009|69|188|0
+Jonas Brodin|MIN|D|25|D+ C D C- A|954|63|228|1
+Brock Faber|MIN|D|7|A+ A- D+ D+ A|262|35|101|1
+Quinn Hughes|MIN|D|43|A A D- F A|542|76|453|1
+Matt Kiersted|MIN|D|26|D D- F D- C+|72|3|12|0
+Olli Maatta|MIN|D|3|C D D+ C B|829|45|171|0
+David Spacek|MIN|D|82|F D+ F F D|20|0|3|0
+Jared Spurgeon|MIN|D|46|B B F F A-|1044|125|325|1
+Filip Gustavsson|MIN|G|32|A- B+ A B+ A-|226|0.909|115|0
+Jesper Wallstedt|MIN|G|30|A+ A A A A|73|0.908|40|1
+Michael Amadio|OTT|R|22|C+ C+ C B+ D+ C+ C|563|97|102|0
+Drake Batherson|OTT|R|19|C+ A+ A+ A A- B+ C|511|165|231|1
+Andre Burakovsky|OTT|L|95|C C C D+ B B- C|793|168|258|0
+Nick Cousins|OTT|C|21|D+ D D B- D- C- C|760|90|135|0
+Dylan Cozens|OTT|C|24|S B+ B+ B+ B+ B+ C|485|121|175|1
 William Eklund|OTT|L|27|C+ C B B A D- C|256|51|114|1
-Warren Foegele|OTT|L|37|B B- C- C D B- C|594|118|112|0
-Claude Giroux|OTT|R|28|D+ C+ B- A A D- D|1374|385|795|0
-Ridly Greig|OTT|C|71|B+ D+ C B+ C+ C- C|272|45|68|1
-Stephen Halliday|OTT|C|34|C- D+ C- C+ C+ A- C|59|9|14|0
-Hayden Hodgson|OTT|R|42|D+ D D C- D A- C|30|2|3|0
-Shane Pinto|OTT|C|12|C+ A- B A- C+ B+ C|311|85|89|1
-Tim Stützle|OTT|C|18|S A+ S S A+ C- C|476|165|278|1
-Philip Tomasino|OTT|R|62|D- D- D+ D+ C D C|232|38|65|0
-Fabian Zetterlund|OTT|L|20|B- B- C+ A- C+ C- C|358|71|91|0
-Thomas Chabot|OTT|D|72|B A- C C S|594|80|269|1
-Tyler Kleven|OTT|D|43|C- B A+ A D+|194|9|29|0
-Nikolas Matinpalo|OTT|D|33|A- D B B D-|121|2|11|0
-Jake Sanderson|OTT|D|85|S A+ D+ C A+|324|40|157|1
-Jordan Spence|OTT|D|10|C B- D- F A|282|16|83|1
-Artem Zub|OTT|D|2|D- C+ B- C+ A-|409|25|98|1
-Samuel Ersson|OTT|G|30|F F F F F|155|0.884|68|0
-Linus Ullmark|OTT|G|35|C C B- A B|356|0.915|205|1
-Ivan Barbashev|VGK|L|49|C+ B+ B+ A B+ D+ C|695|154|215|1
-Braeden Bowman|VGK|R|42|D- D C C- C+ C+ C|82|13|22|0
-Trevor Connelly|VGK|L|24|B+ B- B B+ B- D C|28|10|11|0
-Nic Dowd|VGK|C|26|D+ F D- C D B- C|685|90|111|0
-Jack Eichel|VGK|C|9|A A- B+ A+ S C+ D|718|278|457|1
-Marc Gatcomb|VGK|C|17|B- D- F F F C+ C|114|12|7|0
-Tomas Hertl|VGK|C|48|D+ B+ B+ A- B+ A- C|901|287|342|1
-Brett Howden|VGK|C|21|A B- C+ C D B C|517|82|93|0
-William Karlsson|VGK|C|71|D+ C+ C+ B B- D C|780|192|276|1
-Raphael Lavoie|VGK|C|36|F D- D- D- D A C|31|1|2|0
-Mitch Marner|VGK|R|93|D+ B+ A A+ S D C|764|249|604|1
-Victor Olofsson|VGK|L|95|B B- C A- C+ F C|463|127|129|0
-Mark Stone|VGK|R|61|C- S S S A+ B C|793|270|460|1
-Rasmus Andersson|VGK|D|4|B- A+ B- C- C-|645|67|220|1
-Dylan Coghlan|VGK|D|52|F C B- C+ B-|135|6|18|0
-Noah Hanifin|VGK|D|15|A+ B C- C+ A-|848|77|282|1
-Jeremy Lauzon|VGK|D|5|B+ D A+ A- D|412|16|45|0
-Brayden McNabb|VGK|D|3|F C+ B A- A-|913|38|163|1
-Shea Theodore|VGK|D|27|B A- D+ C- A+|662|90|321|1
-Parker Wotherspoon|VGK|D|29|C- D- D+ D+ B-|203|4|43|0
-Carter Hart|VGK|G|79|D D D D D+|261|0.904|115|0
-Adin Hill|VGK|G|33|D D D C D|227|0.905|114|1
-Adam Beckman|COL|L|34|D+ D+ C- C+ C C+ C|28|0|4|0
-T.J. Hughes|COL|R|13|C- D+ C+ B B+ D D+|27|4|14|0
-Nazem Kadri|COL|C|91|D+ C+ B B- A- C- C|1089|329|452|1
-Parker Kelly|COL|C|17|C+ B C B F C- C|366|52|49|0
-Zachary L'Heureux|COL|L|68|D- D D D+ D C- C|90|9|12|0
-Gabriel Landeskog|COL|L|92|C- B B- A- B B C|825|272|353|1
-Artturi Lehkonen|COL|L|62|D B+ B A C+ D- C|687|183|180|1
-Nathan MacKinnon|COL|C|29|S A+ A+ S S C C|970|430|742|1
-Taylor Makar|COL|L|16|C- D D D+ D+ C+ C|17|0|0|0
-Martin Necas|COL|C|88|S S A+ A+ A+ B- C|543|173|282|1
-Brock Nelson|COL|C|11|B A A A+ B B+ C|1028|345|331|1
-Logan O'Connor|COL|R|25|C D F C D D D-|372|46|64|0
-Nicolas Roy|COL|C|10|F D C- C C B C|464|80|120|0
-Jaden Schwartz|COL|L|71|D- B+ B- C- C+ F A+|888|242|327|0
-Fedor Svechkov|COL|C|9|B+ F D- C- C- D+ C|149|15|28|0
-Brent Burns|COL|D|84|B- A A A+ A-|1606|273|680|0
-Noah Juulsen|COL|D|47|F D- C C D-|228|4|26|0
-Brett Kulak|COL|D|27|B- C- D D C+|690|29|114|1
-Cale Makar|COL|D|8|S S D- D- S|493|143|393|1
-Sam Malinski|COL|D|70|A B+ D- D- A-|207|16|61|1
-Josh Manson|COL|D|42|B B A B+ B|718|45|160|0
-Mike Reilly|COL|D|5|D C- D+ D+ B-|472|19|116|0
-Devon Toews|COL|D|7|B B+ D D S|568|75|251|1
-Mackenzie Blackwood|COL|G|39|B+ B+ A- B- A-|311|0.906|140|1
-Scott Wedgewood|COL|G|41|A A+ A+ A+ A+|207|0.908|96|0
-Jamie Benn|DAL|L|14|F A B+ C B+ A- C|1279|420|583|0
-Colin Blackwell|DAL|C|15|B F F D D+ F C|384|45|62|0
-Oskar Bäck|DAL|C|10|D F D- C D B C|154|9|20|0
-Matt Duchene|DAL|C|95|D A- A B+ A C- C|1195|387|549|1
-Radek Faksa|DAL|C|12|D D- F D+ D+ A- C|789|96|139|0
-Roope Hintz|DAL|C|24|A+ A- A- A- A A- C|548|199|245|1
-Justin Hryckowian|DAL|C|49|C- C C+ C- D+ C- C|113|16|20|0
-Arttu Hyry|DAL|R|25|D C- D C- D- B C|52|8|6|0
-Wyatt Johnston|DAL|C|53|C- A S B+ A- D+ C|353|145|144|1
-Joel Kiviranta|DAL|L|22|B D- F B F F C|368|41|32|0
-David Perron|DAL|L|16|D+ B- C+ C+ C C C|1252|333|480|0
-Mikko Rantanen|DAL|R|96|B- A A+ A- S S C|743|328|487|1
-Jason Robertson|DAL|L|21|C+ A+ A+ A+ A B A+|483|227|296|1
-Tyler Seguin|DAL|C|91|D- B+ B+ C+ B+ B- D+|1043|371|466|0
-Sam Steel|DAL|C|18|C- D+ C- C- C+ D+ C|515|62|116|1
-Lian Bichsel|DAL|D|6|D B- S S D-|106|8|10|0
-Kyle Burroughs|DAL|D|28|F F D+ D- C-|210|5|17|0
-Kyle Capobianco|DAL|D|20|D C- C- C D+|112|7|10|0
-Thomas Harley|DAL|D|55|B- B B- B A+|294|41|114|1
-Miro Heiskanen|DAL|D|4|A- B+ D C- A+|574|73|292|1
-Esa Lindell|DAL|D|23|D- D+ C+ B+ A+|788|60|192|1
-Nils Lundkvist|DAL|D|5|B- C D+ D+ C|262|13|51|0
-Tyler Myers|DAL|D|57|B C+ A+ A+ D-|1163|100|308|1
-Trey Taylor|DAL|D|27|D D+ D+ C- C-|9|0|0|0
-Casey DeSmith|DAL|G|1|B+ A- A- A+ A|227|0.909|101|0
-Jake Oettinger|DAL|G|29|B B+ C+ A- B+|326|0.910|199|1
-Aleksander Barkov|FLA|C|16|D- B B+ A A+ B+ C|810|287|498|1
-Sam Bennett|FLA|C|9|C A- B B+ B- C+ C|795|201|214|1
-Lars Eller|FLA|C|20|C D D C D+ B- C|1212|197|253|0
+Warren Foegele|OTT|L|37|B B- C- C D B- C|596|118|113|0
+Claude Giroux|OTT|R|28|D+ C+ B- A A D- D|1386|389|800|0
+Ridly Greig|OTT|C|71|B+ D+ C B+ B- C- C|284|45|73|1
+Stephen Halliday|OTT|C|34|C- D C- C+ C+ A- C|71|10|17|0
+Hayden Hodgson|OTT|R|42|D+ D- D- C D- A- C|39|3|4|0
+Shane Pinto|OTT|C|12|C+ A- B A- C+ B+ C|323|90|94|1
+Tim Stützle|OTT|C|18|S A+ S S A+ C- C|488|170|284|1
+Philip Tomasino|OTT|R|62|D- D- D D+ C D C|234|38|65|0
+Fabian Zetterlund|OTT|L|20|B- B- C+ A- C+ C- C|370|73|95|0
+Thomas Chabot|OTT|D|72|B A- C C S|606|80|276|1
+Tyler Kleven|OTT|D|43|C- B A+ A C-|206|10|34|0
+Nikolas Matinpalo|OTT|D|33|A- D B B D+|133|2|15|0
+Jake Sanderson|OTT|D|85|S A+ D+ C A+|336|42|160|1
+Jordan Spence|OTT|D|10|C B- F F A-|294|17|85|1
+Artem Zub|OTT|D|2|D- C+ B- C+ A-|420|25|100|1
+Samuel Ersson|OTT|G|30|F F F F F|157|0.884|69|0
+Linus Ullmark|OTT|G|35|C C B- A B|367|0.915|211|1
+Jesper Boqvist|NJD|C|70|A- D- D- D D- C- C|426|58|63|0
+Jesper Bratt|NJD|L|63|B+ C+ A- A S F C|670|176|368|1
+Connor Brown|NJD|R|16|A- C B- B- C+ D- C|709|139|187|1
+Luke Evangelista|NJD|R|77|C D- C+ A A- D C|291|54|117|1
+Cody Glass|NJD|C|12|D+ C C+ C- D B C|356|57|71|0
+Arseny Gritsyuk|NJD|R|81|B- B- C A B C- D|107|29|40|0
+Nico Hischier|NJD|C|13|B A- A- A- B+ C+ C|650|219|305|1
+Jack Hughes|NJD|C|86|B- B A- A+ A+ F C|470|186|294|1
+Amadeus Lombardi|NJD|C|93|B- D D+ D+ C D- C|32|0|7|0
+Anthony Mantha|NJD|R|39|B A+ A- B- B- A+ C|614|185|193|0
+Timo Meier|NJD|R|28|B- B+ B B+ B- B+ C|739|257|251|1
+Stefan Noesen|NJD|R|11|F D D+ D D+ B- C|503|86|94|0
+Evan Rodrigues|NJD|C|17|C- C- C- B- C D C|655|115|170|0
+Ben Steeves|NJD|L|68|D+ C C C+ C+ F C|3|0|1|0
+Declan Chisholm|NJD|D|47|D C- D+ C- D+|163|10|26|0
+Brenden Dillon|NJD|D|5|B D- A+ A D-|1084|43|187|0
+Ethan Edwards|NJD|D|73|C- C F F C+|0|0|0|0
+Dougie Hamilton|NJD|D|7|D- A+ A+ A+ B-|953|166|392|1
+Luke Hughes|NJD|D|43|A+ A C- C- A-|263|37|120|1
+Johnathan Kovacevic|NJD|D|8|F F A A C-|272|10|46|0
+Brett Pesce|NJD|D|22|D- D- C- C+ B-|764|44|189|1
+Jonas Siegenthaler|NJD|D|71|D+ F B+ B- C+|490|11|85|1
+Anton Silaev|NJD|D|52|C C B A- C-|17|1|2|0
+Jake Allen|NJD|G|34|C C+ B+ B+ B|512|0.906|234|0
+Connor Hellebuyck|NJD|G|37|A- A- A B+ B+|648|0.915|361|1
+Aleksander Barkov|FLA|C|16|D+ B B+ A+ A+ B+ C|822|291|507|1
+Sam Bennett|FLA|C|9|C A- B B+ B- C+ C|807|202|219|1
+Lars Eller|FLA|C|20|C D D C D+ B C|1222|198|254|0
 Jonah Gadjovich|FLA|L|12|D- F F F F A- C|170|10|11|0
-Garnet Hathaway|FLA|R|21|C F F D- F A- C|698|76|88|0
-Bokondji Imama|FLA|L|14|F F F C- D- B+ C|59|2|0|0
-Anton Lundell|FLA|C|15|D C B- A- B C C|386|86|129|1
-Eetu Luostarinen|FLA|C|27|C- D- D+ B+ C B- C|475|65|105|0
-Brad Marchand|FLA|L|63|C+ A A+ B A- D- C|1158|452|587|0
-Sam Reinhart|FLA|C|13|C A A+ A A- C C-|867|335|371|1
-Cole Schwindt|FLA|R|79|F D+ D+ D+ D- B C|93|6|9|0
-Brady Tkachuk|FLA|L|8|D+ A- B+ A+ A- A+ C|600|226|265|0
-Matthew Tkachuk|FLA|L|19|F B A A A+ B C|701|260|446|1
-Carter Verhaeghe|FLA|C|23|B- B+ B+ A- B+ C C|516|184|197|1
-Sandis Vilmanis|FLA|L|95|D C- C- C+ D+ C- C|44|7|8|0
-Uvis Balinskis|FLA|D|26|B+ B C- D D-|169|10|27|0
-Aaron Ekblad|FLA|D|5|C- C+ A- A- B+|830|125|291|1
-Gustav Forsling|FLA|D|42|A+ A C- D+ A|584|61|163|1
-Radko Gudas|FLA|D|6|D+ C+ B+ C- C-|904|42|170|0
-Seth Jones|FLA|D|3|B- A- B B+ B|940|109|391|1
-Dmitry Kulikov|FLA|D|7|F D- B C C+|1064|51|200|0
-Niko Mikkola|FLA|D|77|B D+ B B+ B|424|20|61|1
-Jacob Markstrom|FLA|G|25|D- D D- D- D|594|0.906|274|1
-Akira Schmid|FLA|G|40|C- D D+ D D+|94|0.897|38|0
-Anthony Cirelli|TBL|C|71|C+ B+ A- A B C B|606|154|206|1
-Conor Geekie|TBL|C|94|C- C- D- D+ F A C-|86|13|9|0
-Zemgus Girgensons|TBL|C|28|B- D D- D F B C|865|101|117|0
-Gage Goncalves|TBL|C|93|B- D+ C B- C C+ C|159|21|37|0
-Yanni Gourde|TBL|C|37|D+ D+ D+ B- B- D- C|693|143|234|0
-Jake Guentzel|TBL|C|59|C A S A+ A- D- C|707|321|370|1
-Brandon Hagel|TBL|L|38|A A A+ S A- C+ C|468|174|222|1
-Pontus Holmberg|TBL|R|29|B D+ D+ C+ D+ C C|253|36|48|0
-Nikita Kucherov|TBL|R|86|B- S S S S D- C|905|411|746|1
-Lucas Mercuri|TBL|C|75|C- C C C+ C A- B-|1|0|0|0
-Ilya Mikheyev|TBL|R|95|A+ B C D+ D C+ C|453|103|106|1
-Sam O'Reilly|TBL|R|23|C C+ C C- C- C+ C|9|2|1|0
-Brayden Point|TBL|C|21|A+ B A A A F C|743|329|375|1
-Scott Sabourin|TBL|R|49|D D- D- D D+ A- C|83|4|11|0
-Jeffrey Viel|TBL|L|25|C+ F D- C- D B C|122|6|12|0
-John Carlson|TBL|D|74|B S B+ A- A+|1185|177|629|1
-Erik Cernak|TBL|D|81|B- D- A A B-|522|26|103|0
-Max Crozier|TBL|D|24|C- D- B B- C|68|1|15|0
-Charle-Edouard D'Astous|TBL|D|51|C+ B+ A- B- C-|95|10|33|1
-Victor Hedman|TBL|D|77|C+ A+ A- A+ A-|1187|176|641|0
-Emil Lilleberg|TBL|D|78|C D- B+ B D|174|5|31|0
-Ryan McDonagh|TBL|D|27|D C C C+ A|1084|88|359|1
-J.J. Moser|TBL|D|90|B D+ D D+ A-|364|25|91|1
-Dennis Hildeby|TBL|G|35|B B B- C+ C|33|0.898|12|0
-Andrei Vasilevskiy|TBL|G|88|S S S S S|617|0.916|382|1
-Mavrik Bourque|NSH|C|22|B- C+ C+ B C D- C|179|33|42|1
-Ross Colton|NSH|C|79|A C+ D+ B D+ D+ C|431|96|90|0
-Jack Drury|NSH|C|18|D+ D- D B D+ D C|295|33|56|1
-Adam Edstrom|NSH|C|84|B+ D- F D- F A+ A|124|16|8|0
-Filip Forsberg|NSH|L|9|D A+ A+ A- A- B- A|889|369|416|1
-Nils Hoglander|NSH|L|21|D- C- D- B- C- F C|358|66|66|0
-Alexander Kerfoot|NSH|C|14|C- C- C+ C+ C- D C|666|108|205|0
-Jonathan Marchessault|NSH|C|81|F B- B- C B+ D- C|798|267|315|1
-Ryan O'Reilly|NSH|C|90|C- B+ A A- A C+ C|1260|337|586|1
-Vitali Pinchuk|NSH|C|51|D+ D+ D+ C- D+ B C|13|1|1|0
-Reid Schaefer|NSH|L|49|C C- D+ D- F A C|66|8|4|0
-Steven Stamkos|NSH|C|91|B+ S A+ B B C C|1273|638|645|1
-Shane Wright|NSH|C|15|B- D+ C+ C C+ C- C|196|40|46|0
-Nicolas Hague|NSH|D|41|C+ B- S S D+|445|24|80|0
-Daemon Hunt|NSH|D|52|D+ F D- D D-|67|0|8|0
-Roman Josi|NSH|D|59|C A+ C D+ B-|1057|206|599|1
-Ilya Lyubushkin|NSH|D|46|D- F C+ C D+|487|7|63|0
-Nick Perbix|NSH|D|48|D- D C B C-|325|18|63|1
-Brady Skjei|NSH|D|76|A B- B- B C+|800|82|234|1
-Jayden Struble|NSH|D|3|C- D B- D+ D+|197|11|31|0
-Adam Wilsby|NSH|D|2|A- D D- D B-|108|3|29|1
-Justus Annunen|NSH|G|29|C B- C- D+ C|88|0.897|40|0
-Juuse Saros|NSH|G|74|C+ D+ B C- C-|487|0.912|239|1
-Riley Duran|BOS|C|62|D+ C- C C- C B C+|3|0|0|0
-Morgan Geekie|BOS|C|39|C- S A C+ B- B+ C|441|118|133|1
-James Hagens|BOS|C|44|F C- C- C+ C+ D C|21|7|7|0
-Tanner Jeannot|BOS|L|84|C+ D D- D D+ A C|398|57|65|0
-Mark Kastelic|BOS|C|47|B+ C- D D- D- S C|314|35|35|0
-Marat Khusnutdinov|BOS|C|92|B+ C- C D D D- C|195|24|32|0
-Sean Kuraly|BOS|C|52|C+ D- F D- D+ B+ C|657|71|107|0
-Elias Lindholm|BOS|C|28|F B+ B+ C A- C+ C|995|263|411|1
-Fraser Minten|BOS|C|93|B B- C+ B- D+ B C|134|29|26|1
-Casey Mittelstadt|BOS|C|11|C C B C- B C C|536|105|188|0
-David Pastrnak|BOS|R|88|D- A A- A- S C C|858|431|534|1
-JJ Peterka|BOS|R|10|B+ B+ B+ B+ B D C|347|100|116|1
-Matthew Poitras|BOS|C|51|F D- D B- C D+ C|90|11|23|0
-Pavel Zacha|BOS|C|18|C A A C+ A- B+ C|732|162|265|1
-Jonathan Aspirot|BOS|D|45|B- C+ B+ C C|69|3|10|0
-Will Borgen|BOS|D|17|B D C C C+|400|20|68|1
-Frederic Brunet|BOS|D|42|C D+ C- C+ C|15|1|4|0
-Connor Clifton|BOS|D|75|B D- C D+ F|447|17|68|0
-Hampus Lindholm|BOS|D|27|B+ B- A- A- B|856|79|266|1
-Mason Lohrei|BOS|D|6|C+ C B- A C-|217|19|65|0
-Charlie McAvoy|BOS|D|73|B+ A- B+ C+ B|594|72|303|1
-Nikita Zadorov|BOS|D|91|A B S S B-|830|53|146|1
-Michael DiPietro|BOS|G|30|B- C+ C C C+|12|0.890|5|0
-Jeremy Swayman|BOS|G|1|A- A- A C B+|265|0.909|143|1
-Josh Anderson|MTL|R|17|A+ B C D F A+ C|707|168|117|0
-Owen Beck|MTL|C|62|C D- D- C+ D- C C|42|3|3|0
-Brett Berard|MTL|L|37|D- D- D- C- D- F D-|51|6|5|0
-Zachary Bolduc|MTL|R|76|C C+ C B C- D+ C|201|43|42|0
-Cole Caufield|MTL|R|13|B- A+ A+ A+ B F C|396|181|147|1
-Phillip Danault|MTL|C|24|D D D+ B B- C C+|814|134|286|1
-Ivan Demidov|MTL|R|93|B- B B B+ A- C C|87|21|45|0
-Jake Evans|MTL|C|71|C D+ C D+ C- D C|446|56|107|0
-Oliver Kapanen|MTL|C|91|B- B C+ C- D- C A-|121|24|19|0
-Chris Kreider|MTL|L|22|B A- A- B C+ A C|977|351|290|1
-Dylan Larkin|MTL|C|89|B A A B- A- C+ C|822|278|373|1
-Alex Newhook|MTL|C|15|B B- B- C D+ C- C|366|77|87|0
-Juraj Slafkovský|MTL|L|20|A- B+ A- A- A- A C|310|75|124|1
-Nick Suzuki|MTL|C|14|A+ A- A+ A+ S C- C|559|177|320|1
-Alexandre Texier|MTL|L|85|D C- D+ C C- C+ B+|311|50|67|0
-Florian Xhekaj|MTL|L|63|D- D D D C- B C|19|1|3|0
-Alexandre Carrier|MTL|D|45|C D F F C|397|21|96|0
-Noah Dobson|MTL|D|53|A- A- C+ B- B-|496|62|224|1
-Adam Engstrom|MTL|D|42|D D D D+ C+|35|1|2|0
-Kaiden Guhle|MTL|D|21|B- C B- C+ B-|230|20|55|1
-Lane Hutson|MTL|D|48|A+ B F F A+|194|23|147|1
-Mike Matheson|MTL|D|8|A A C C- B|714|82|225|1
-David Reinbacher|MTL|D|64|D C- C B- C+|6|0|1|0
-Arber Xhekaj|MTL|D|72|C- C S A F|257|11|27|0
-Jakub Dobes|MTL|G|75|C+ C+ C C+ C+|70|0.897|40|1
-Jacob Fowler|MTL|G|32|A+ B+ B+ A- B+|34|0.911|19|0
-Yegor Borikov|UTA|R|65|C- C+ C C+ C C- C|2|1|0|0
-Daniil But|UTA|L|50|D+ D+ D C+ C- B C|52|5|9|0
-Michael Carcone|UTA|L|53|A+ C C- C+ D+ F C|251|51|40|0
-Logan Cooley|UTA|C|92|S A A B B+ C- C|236|84|99|1
-Lawson Crouse|UTA|L|67|A- B+ C+ B- D- A B|695|144|125|1
-Dylan Guenther|UTA|R|11|A A+ A B+ B+ C C|250|98|102|1
-Barrett Hayton|UTA|C|27|B+ D C B- B- B- C|387|69|100|0
-Clayton Keller|UTA|R|9|B+ B+ A- A+ S F C|711|228|399|1
-Anders Lee|UTA|L|72|C- B- B- B+ C+ A A|952|313|250|0
-Jack McBain|UTA|C|22|D D D+ C D+ A+ B+|345|48|67|0
-Liam O'Brien|UTA|C|38|D F F D- F B+ C|280|15|25|0
-Nick Schmaltz|UTA|C|8|A+ A- A+ A A D C|689|184|333|1
-Kevin Stenlund|UTA|C|82|D- D F D- D A- C|397|48|50|0
-Vincent Trocheck|UTA|C|16|A- A- B+ A- A- D+ C|897|246|403|1
-Kailer Yamamoto|UTA|R|56|C- B B- C+ C F C|394|76|97|0
-Gregor Biber|UTA|D|94|C- C- D+ C- C+|3|0|0|0
-Nick DeSimone|UTA|D|57|D+ D D- D+ C+|112|5|16|0
-Artem Duda|UTA|D|84|D+ D+ D- D C-|7|0|0|0
-Zac Jones|UTA|D|15|D+ D- F D- C|125|6|25|0
-Maveric Lamoureux|UTA|D|10|D C- A A+ C|20|1|3|0
-John Marino|UTA|D|6|B+ C- D D+ A|452|25|137|1
-Andrew Peeke|UTA|D|20|D- C- B- B D|415|20|67|0
-Nate Schmidt|UTA|D|88|C B D+ D B|840|58|207|1
-Mikhail Sergachev|UTA|D|98|A+ A+ A- B B|658|80|315|1
-Dmitri Simashev|UTA|D|26|C+ B C C+ F|57|6|5|0
-MacKenzie Weegar|UTA|D|52|C+ B C+ D+ B-|658|65|223|1
-Sebastian Cossa|UTA|G|33|C- D+ D D D|13|0.870|7|0
-Karel Vejmelka|UTA|G|70|D+ D+ C+ C+ C|281|0.898|117|1
-Morgan Barron|WPG|C|36|A+ C D D+ D- A C|350|47|49|0
-Viggo Björck|WPG|C|61|C+ D+ D+ C- C F D|29|2|5|0
-Kyle Connor|WPG|L|81|C+ A+ A A+ A D+ F|724|345|367|1
-Alex Iafallo|WPG|L|9|C C C B- C- C- C|692|128|171|0
-Cole Koepke|WPG|L|45|A+ D+ F F F C+ C|188|22|19|0
-Adam Lowry|WPG|C|17|C- D D B- C- A- C|874|129|175|1
-Dawson Mercer|WPG|C|19|D+ B- B- B- C D- A|439|109|114|1
-Vladislav Namestnikov|WPG|C|7|C D- C- B- C+ D C|852|145|206|0
-Nino Niederreiter|WPG|R|62|D- C- C- C- C- B C-|1042|248|251|0
-Cole Perfetti|WPG|C|91|D- C- C+ B+ B+ D- C|319|69|110|1
-Isak Rosen|WPG|R|27|C+ C- C- F D- D C|71|7|6|0
-Mark Scheifele|WPG|C|55|A- A+ S A+ A+ B+ C|990|381|561|1
-Gabriel Vilardi|WPG|C|13|D- B+ A+ A- A- B+ C|381|127|139|1
-Brayden Yager|WPG|C|29|D- D D D D+ D- C|17|1|1|0
-Tyrel Bauer|WPG|D|77|D+ D+ B B- D-|22|1|1|0
-Dylan DeMelo|WPG|D|2|F F D+ D+ A-|738|24|166|1
-Mario Ferraro|WPG|D|38|C- B- C- D D|519|26|92|0
-Haydn Fleury|WPG|D|24|A- C- C+ B F|360|12|39|0
-Josh Morrissey|WPG|D|44|B- A- D- D- S|753|96|343|1
-Neal Pionk|WPG|D|4|D- B D+ D- A-|616|52|231|1
-Elias Salomonsson|WPG|D|57|C- D+ F F C-|44|1|5|0
-Dylan Samberg|WPG|D|54|C C B A- A|311|13|65|1
-Henry Thrun|WPG|D|8|F F C+ C+ F|131|5|20|0
-Nico Daws|WPG|G|35|B B- C+ C+ C+|66|0.898|30|0
-Stuart Skinner|WPG|G|74|D+ D- D+ D- D|244|0.901|130|1
-Jonatan Berggren|STL|R|29|B- D+ C- C+ C D+ C|229|42|50|0
-Pavel Buchnevich|STL|L|89|D- B+ B+ A- B+ B- C|699|209|311|1
+Garnet Hathaway|FLA|R|21|C F F D- F A- C|706|76|89|0
+Bokondji Imama|FLA|L|14|F F F C- D- B+ C|67|2|0|0
+Anton Lundell|FLA|C|15|D C B- A- B C+ C|398|89|131|1
+Eetu Luostarinen|FLA|C|27|C- D D+ B+ C- B- C|487|67|106|0
+Brad Marchand|FLA|L|63|C+ A A+ B A- D- C|1170|454|592|0
+Sam Reinhart|FLA|C|13|C A A+ A A- C C-|879|342|376|1
+Brady Tkachuk|FLA|L|8|D+ A- B+ A+ A- A+ C|612|231|270|0
+Matthew Tkachuk|FLA|L|19|F B A A A+ B C|711|264|454|1
+Carter Verhaeghe|FLA|C|23|B B+ B+ A- B+ C C|528|188|202|1
+Sandis Vilmanis|FLA|L|95|D C- C- B- D C C|55|8|9|0
+Uvis Balinskis|FLA|D|26|B+ B C- D D-|179|11|29|0
+Aaron Ekblad|FLA|D|5|C- C+ A A- B|842|125|296|1
+Gustav Forsling|FLA|D|42|A+ A C- D+ A|596|63|167|1
+Radko Gudas|FLA|D|6|D+ C+ B C- D+|907|42|170|0
+Seth Jones|FLA|D|3|B- A- B B+ B|952|113|398|1
+Dmitry Kulikov|FLA|D|7|F D- B- C C|1076|51|203|0
+Niko Mikkola|FLA|D|77|B D+ B- B B|436|21|62|1
+Jacob Markstrom|FLA|G|25|D- D+ D D D|603|0.906|281|1
+Akira Schmid|FLA|G|40|C- D C- D D+|97|0.897|39|0
+Ivan Barbashev|VGK|L|49|C+ B+ B+ A B+ D+ C|709|156|222|1
+Braeden Bowman|VGK|R|42|D- D C C- B- C C|95|16|26|0
+Trevor Connelly|VGK|L|24|A- C+ B- B B- D C|42|11|16|0
+Nic Dowd|VGK|C|26|D+ F D- C D B- C|698|91|113|0
+Jack Eichel|VGK|C|9|A A- B+ S S C+ D|732|280|466|1
+Marc Gatcomb|VGK|C|17|B- D- F F F B- C|127|12|9|0
+Tomas Hertl|VGK|C|48|D+ B+ B+ A- B+ A- C|915|290|347|1
+Alexander Holtz|VGK|R|10|D- D+ D D C- D+ C|194|26|30|0
+Brett Howden|VGK|C|21|A B- C+ C+ D B C|523|82|96|0
+William Karlsson|VGK|C|71|C- C+ C+ B B- D C|794|198|279|1
+Raphael Lavoie|VGK|C|36|F F D- D- D+ A- C|44|3|5|0
+Mitch Marner|VGK|R|93|D+ B+ A A+ S D C|778|255|614|1
+Victor Olofsson|VGK|L|95|B B- C+ A- C+ F C|469|129|132|0
+Mark Stone|VGK|R|61|C- S S S A+ B C|804|275|466|1
+Rasmus Andersson|VGK|D|4|B- A+ B- C- C|654|68|223|1
+Dylan Coghlan|VGK|D|52|F C- B- C+ B-|143|6|21|0
+Noah Hanifin|VGK|D|15|A+ B C- C+ A-|859|78|282|1
+Jeremy Lauzon|VGK|D|5|B+ D A+ A- D|426|18|47|0
+Brayden McNabb|VGK|D|3|F C+ B+ A- A|927|40|165|1
+Shea Theodore|VGK|D|27|B A- D+ C- A+|676|94|323|1
+Parker Wotherspoon|VGK|D|29|C- D- D+ D+ B-|217|4|44|0
+Carter Hart|VGK|G|79|D D D D D+|267|0.903|116|0
+Adin Hill|VGK|G|33|D D D C- D+|234|0.905|118|1
+T.J. Hughes|COL|R|13|D+ D+ C+ B B+ D D+|39|6|19|0
+Nazem Kadri|COL|C|91|D+ C+ B B- A- D+ C|1101|334|454|1
+Parker Kelly|COL|C|17|C+ B C B F C- C|378|53|51|0
+Zachary L'Heureux|COL|L|68|D- D D D+ D- C- C|97|10|12|0
+Gabriel Landeskog|COL|L|92|C- B B- A- B B C|837|273|357|1
+Artturi Lehkonen|COL|L|62|D B+ B A C+ D- C|699|186|185|1
+Nathan MacKinnon|COL|C|29|S A+ A+ S S C C|974|435|744|1
+Martin Necas|COL|C|88|S A+ A+ A+ A+ B- C|554|175|288|1
+Brock Nelson|COL|C|11|B A A A+ B B+ C|1040|348|335|1
+Logan O'Connor|COL|R|25|C D F C D D D-|380|47|65|0
+Nicolas Roy|COL|C|10|F D C- C C B C|476|84|123|0
+Jaden Schwartz|COL|L|71|D- B+ B- C- C+ F A+|900|242|329|0
+Fedor Svechkov|COL|C|9|B+ F D- C- C- D+ C|155|15|28|0
+Brent Burns|COL|D|84|C+ A A- A A-|1618|274|683|0
+Noah Juulsen|COL|D|47|F D- C C D-|234|4|26|0
+Brett Kulak|COL|D|27|B- C- D D C+|702|29|116|1
+Cale Makar|COL|D|8|S S D- D- S|505|145|403|1
+Sam Malinski|COL|D|70|A B+ D- D- A-|219|17|67|1
+Josh Manson|COL|D|42|B- B A B+ B|720|45|160|0
+Mike Reilly|COL|D|5|D C- D+ D+ B-|477|19|117|0
+Devon Toews|COL|D|7|B B+ D D S|580|77|251|1
+Mackenzie Blackwood|COL|G|39|B+ B+ A- B A-|311|0.906|140|1
+Ilya Nabokov|COL|G|30|C+ C+ C- C C|5|0.898|3|0
+Scott Wedgewood|COL|G|41|A A+ A+ A+ A+|214|0.908|99|0
+Mavrik Bourque|NSH|C|22|B- C+ C+ B C+ D- C|189|36|49|1
+Ross Colton|NSH|C|79|A C+ D+ B D D+ C|443|99|91|0
+Jack Drury|NSH|C|18|D+ D- D B D+ D C|308|35|58|1
+Adam Edstrom|NSH|C|84|B+ D- F D- F A+ A|137|16|9|0
+Filip Forsberg|NSH|L|9|D A+ A+ A A B- A|902|373|427|1
+Nils Hoglander|NSH|L|21|D- C- D- B- D+ D- C|371|67|66|0
+Alexander Kerfoot|NSH|C|14|C- C- C+ B- C D- C|679|110|212|0
+Jonathan Marchessault|NSH|C|81|F B B- C B D- C|811|273|316|1
+Nino Niederreiter|NSH|R|28|D- C- C- C- C- B C-|1049|249|252|0
+Cole O'Hara|NSH|R|19|C- C C C+ C+ D+ C|1|0|1|0
+Ryan O'Reilly|NSH|C|90|C- B+ A+ A- A C+ C|1273|341|595|1
+Vitali Pinchuk|NSH|C|51|D D D+ C- D+ B C|15|1|1|0
+Reid Schaefer|NSH|L|49|C C- D+ F F A C|74|9|5|0
+Steven Stamkos|NSH|C|91|B+ S A+ B B C+ C|1286|644|654|1
+Shane Wright|NSH|C|15|B D+ C+ C+ C C- C|209|42|48|0
+Nicolas Hague|NSH|D|41|C+ C+ S S D+|458|24|82|0
+Daemon Hunt|NSH|D|52|D+ F D- D+ D-|72|0|8|0
+Roman Josi|NSH|D|59|C A+ C C- B-|1070|212|606|1
+Nick Perbix|NSH|D|48|D- D C- B C-|333|18|64|1
+Brady Skjei|NSH|D|76|A B- C+ B C+|813|82|241|1
+Jayden Struble|NSH|D|3|C- D+ C+ D+ D+|210|13|32|0
+Adam Wilsby|NSH|D|2|A- D+ D- D B|121|5|33|1
+Justus Annunen|NSH|G|29|C C+ C- D+ C|92|0.897|41|0
+Juuse Saros|NSH|G|74|C+ D+ B C- C-|497|0.912|245|1
+Josh Anderson|MTL|R|17|A+ B C D F A+ C|721|170|117|0
+Owen Beck|MTL|C|62|C D- D- C+ D C C|54|3|5|0
+Brett Berard|MTL|L|37|D- F D- C- D- F D-|53|6|5|0
+Zachary Bolduc|MTL|R|76|C C+ C B C- D+ C|210|47|44|0
+Cole Caufield|MTL|R|13|B- S S A+ B F C|410|186|154|1
+Phillip Danault|MTL|C|24|D D D+ B- B- C+ C+|828|135|289|1
+Ivan Demidov|MTL|R|93|B- B B B+ A- C C|89|21|45|0
+Jake Evans|MTL|C|71|C D+ C- D C- D C|460|57|108|1
+Oliver Kapanen|MTL|C|91|B- B B- C D C A-|135|30|25|0
+Chris Kreider|MTL|L|22|B A- A- B C+ A C|982|351|292|0
+Dylan Larkin|MTL|C|89|B A A B- A- C+ C|833|284|378|1
+Alex Newhook|MTL|C|15|B B- C+ C D+ C- C|380|78|90|0
+Juraj Slafkovský|MTL|L|20|A- B+ A A- A- A C|321|79|131|1
+Nick Suzuki|MTL|C|14|A+ A- A+ A+ S C- C|573|182|333|1
+Alexandre Texier|MTL|L|85|D D+ D C- C- C+ B+|323|50|68|0
+Florian Xhekaj|MTL|L|63|D- D D D D+ B C|25|2|3|0
+Alexandre Carrier|MTL|D|45|C- D F F C|411|22|98|0
+Noah Dobson|MTL|D|53|A- A- C+ C+ B-|510|64|225|1
+Adam Engstrom|MTL|D|42|D D- D D+ C+|41|1|2|0
+Kaiden Guhle|MTL|D|21|B- C+ B- C+ B-|232|20|56|1
+Lane Hutson|MTL|D|48|A+ B F F A+|208|26|162|1
+Mike Matheson|MTL|D|8|A A C C- B|724|83|227|1
+David Reinbacher|MTL|D|64|D- D+ C B- B-|16|1|5|0
+Arber Xhekaj|MTL|D|72|C- C- S A F|271|11|28|0
+Jakub Dobes|MTL|G|75|C+ C+ C C C+|76|0.898|43|1
+Jacob Fowler|MTL|G|32|A B+ B+ A- B+|42|0.908|23|0
+Yegor Borikov|UTA|R|65|C- D+ D+ C D+ C- C|15|2|0|0
+Michael Carcone|UTA|L|53|A+ C C- C+ D+ D- C|251|51|40|0
+Logan Cooley|UTA|C|92|S A+ A B A- C- C|248|88|106|1
+Lawson Crouse|UTA|L|67|A- B+ C+ B- D- A B|708|146|125|1
+Dylan Guenther|UTA|R|11|A A+ A B+ B+ C C|263|103|106|1
+Barrett Hayton|UTA|C|27|B+ D C B- B- B- C|400|70|102|0
+Clayton Keller|UTA|R|9|B+ B+ A- A S F C|724|230|406|1
+Anders Lee|UTA|L|72|C- B- B- B+ C+ A A|965|316|255|0
+Jack McBain|UTA|C|22|D D- D+ C C- A+ B+|358|48|73|0
+Liam O'Brien|UTA|C|38|D F F D- F B+ C|283|15|25|0
+Nick Schmaltz|UTA|C|8|A+ A- A+ A- A D C|699|187|335|1
+Kevin Stenlund|UTA|C|82|D- D F D- D A- C|410|49|52|0
+Vincent Trocheck|UTA|C|16|A- A- B+ A- A- D+ C|910|250|407|1
+Kailer Yamamoto|UTA|R|56|C- B- B- C+ C- F C|405|76|98|0
+Nick DeSimone|UTA|D|57|D+ D D- D+ C|114|5|16|0
+Zac Jones|UTA|D|15|D D F D- C-|132|7|26|0
+Maveric Lamoureux|UTA|D|10|D C- A A C|20|1|3|0
+John Marino|UTA|D|6|B+ C D D+ A|462|27|138|1
+Andrew Peeke|UTA|D|20|D- C- B- B D|428|20|68|0
+Nate Schmidt|UTA|D|88|C B D D B+|850|58|209|1
+Mikhail Sergachev|UTA|D|98|A+ A+ B+ B B|664|80|317|1
+Dmitri Simashev|UTA|D|26|C B+ C C+ F|70|9|5|0
+MacKenzie Weegar|UTA|D|52|C+ B C+ D+ C+|671|66|228|1
+Sebastian Cossa|UTA|G|33|D+ D D D D|16|0.871|7|0
+Karel Vejmelka|UTA|G|70|C- D+ C+ C C|292|0.898|124|1
+Jonatan Berggren|STL|R|29|B- D+ C- C+ C D+ C|243|43|54|0
+Pavel Buchnevich|STL|L|89|D- B+ B+ A- A- B- C|711|210|318|1
 Dillon Dube|STL|C|65|C- C C C C D C|328|58|70|0
-Dalibor Dvorsky|STL|R|15|D- C+ D+ D+ D- B- C|99|18|11|0
-Dylan Holloway|STL|L|81|C+ A- B A+ B+ C+ C|252|66|88|1
-Ross Johnston|STL|L|49|D- F F C- D S C|322|14|33|0
-Aleksanteri Kaskimaki|STL|C|41|D+ D D D+ C C C|21|2|4|0
-Connor McMichael|STL|L|77|A- C+ C+ C B D C|339|70|95|1
-Mason McTavish|STL|C|83|D- B- B- B- B B C|331|86|110|0
-Jake Neighbours|STL|L|63|D+ B- B+ A- B C C|307|76|77|1
-Jimmy Snuggerud|STL|R|21|C- A- B B+ B C C|101|36|39|1
-Otto Stenberg|STL|C|28|F D- D D+ C+ D- C|38|3|9|0
-Pius Suter|STL|C|22|F B- C+ C+ C- F C|455|100|101|0
-Robert Thomas|STL|C|18|B+ B A+ S A+ C+ C|557|138|350|1
-Alexey Toropchenko|STL|R|13|A D- F F D A C|341|34|40|0
-Justin Barron|STL|D|72|C C- D C- C-|232|22|45|0
-Philip Broberg|STL|D|6|S B+ C B A+|257|24|71|1
-Brandon Carlo|STL|D|25|C- D+ A- A- C-|716|30|93|1
-Cam Fowler|STL|D|17|C+ C- D+ C B|1151|109|420|1
-Adam Jiricek|STL|D|36|D- C- D+ C- C|20|1|2|0
-Logan Mailloux|STL|D|23|B- B+ B+ B D-|85|9|18|0
-Colton Parayko|STL|D|55|A- A- B+ A+ B|825|81|238|1
-Calle Rosen|STL|D|43|C- C+ D D C+|93|11|20|0
+Dylan Holloway|STL|L|81|C+ A- B A+ B+ C+ C|267|71|93|1
+Ross Johnston|STL|L|49|D- F F C- D- S C|334|15|33|0
+Aleksanteri Kaskimaki|STL|C|41|D+ D D- D+ C- C C|36|5|7|0
+Connor McMichael|STL|L|77|A- C+ C+ C B D C|352|73|99|1
+Mason McTavish|STL|C|83|D- B- B- B- B- B C|346|90|113|0
+Jake Neighbours|STL|L|63|D+ B- B+ A- B- C+ C|322|81|78|1
+Jimmy Snuggerud|STL|R|21|C- A- B B+ B C C|116|43|47|1
+Otto Stenberg|STL|C|28|F D- D C- C+ D- C|48|4|12|0
+Pius Suter|STL|C|22|F B- C+ C+ C- F C|470|104|106|0
+Robert Thomas|STL|C|18|B+ B A+ S A+ C+ C|570|141|362|1
+Alexey Toropchenko|STL|R|13|A+ D- F F D A C|356|37|43|0
+Justin Barron|STL|D|72|C C- D C- C-|247|24|48|0
+Philip Broberg|STL|D|6|S B+ C+ B A+|272|25|79|1
+Brandon Carlo|STL|D|25|D+ D+ A- A- C-|731|31|97|1
+Cam Fowler|STL|D|17|C+ C- D C B|1166|109|424|1
+Logan Mailloux|STL|D|23|C+ B B+ B D-|100|9|21|0
+Colton Parayko|STL|D|55|A- A- B+ A+ B+|840|86|241|1
 Tyler Tucker|STL|D|75|C C+ B+ C+ D|159|8|22|0
-Jordan Binnington|STL|G|50|F F F F F|385|0.902|189|0
-Joel Hofer|STL|G|30|B+ B A A+ A|134|0.910|70|1
-Mathew Barzal|NYI|C|13|B C B A A+ C C|620|155|385|1
-Mitchell Chaffee|NYI|R|26|F D D- D F B- C|122|18|11|0
-Casey Cizikas|NYI|C|53|B D+ D D- F D C|1005|125|160|0
-Anthony Duclair|NYI|L|11|C+ B+ C+ F D+ C- C|695|172|180|0
-Victor Eklund|NYI|R|38|F C- D+ B C- D- C|28|8|6|0
-Pierre Engvall|NYI|L|18|B+ D+ D D D- A- C|380|65|70|0
-Emil Heineman|NYI|L|51|A+ B- C- D- D- B- F|175|35|24|1
-Simon Holmstrom|NYI|R|92|B+ A- B C+ C+ B C|306|70|71|1
-Bo Horvat|NYI|C|14|A A B+ A- B B C|908|309|332|1
-Matias Maccelli|NYI|L|63|C+ B- B- D+ B D- C|313|54|127|0
-Jean-Gabriel Pageau|NYI|C|44|C C+ B- C- B- F C|895|178|232|0
-Ondrej Palat|NYI|L|81|C D+ D+ D- D+ D+ C|932|186|341|0
-Kyle Palmieri|NYI|C|21|D+ B- C D+ B- D+ C|948|280|274|1
-Calum Ritchie|NYI|C|64|B+ C B- D- C B- C|84|16|19|0
-Brayden Schenn|NYI|C|10|C+ B B+ C- B B- B+|1129|303|441|1
-Tony DeAngelo|NYI|D|77|B+ B- D- F C-|509|59|213|0
-Ben Hutton|NYI|D|71|D+ C+ C B- B-|587|32|112|0
-Matthew Kessel|NYI|D|4|D+ D+ B B+ D|119|3|15|0
-Scott Mayfield|NYI|D|24|B D- A- A D-|621|30|110|0
-Adam Pelech|NYI|D|3|B- B- B+ B B-|669|32|149|1
-Ryan Pulock|NYI|D|6|B+ B+ B- B B|653|56|189|1
-Alexander Romanov|NYI|D|28|D C+ C C B-|372|17|67|0
-Matthew Schaefer|NYI|D|48|A+ A C- C A-|109|32|53|1
-Logan Stanley|NYI|D|8|D- B- S A+ C-|303|15|53|1
-Ilya Sorokin|NYI|G|30|A A+ B+ A B+|327|0.915|165|1
-Semyon Varlamov|NYI|G|40|C- C+ C+ B- C+|630|0.915|291|0
-Oliver Bjorkstrand|NYR|R|28|D+ C C+ C- B- D- C|726|191|236|0
-Jaroslav Chmelar|NYR|R|49|B- C- D+ D- F A+ C|47|6|3|0
-Will Cuylle|NYR|L|50|B- B C+ B C A C|276|59|56|1
-Pavel Dorofeyev|NYR|R|16|C A+ A- B+ C+ C C+|253|98|63|1
-Glenn Gawdin|NYR|C|15|D+ C C- D+ C- C+ C|20|2|1|0
-Tye Kartye|NYR|L|24|D+ C- D+ C- D+ C A-|231|32|37|0
-Noah Laba|NYR|C|42|A- D- D+ C- C A- B-|101|10|21|0
-Alexis Lafrenière|NYR|L|13|C+ B- B+ B+ B C C|489|126|146|1
-J.T. Miller|NYR|C|10|B+ B+ A- B+ A+ B+ A-|966|282|500|1
-Gabe Perreault|NYR|R|94|D C+ B- C+ C F C|78|19|19|1
-Taylor Raddysh|NYR|R|14|B C- C- C- C- C+ C|383|52|69|0
-Matt Rempe|NYR|C|73|C- F F D F S C+|95|5|6|0
-Max Sasson|NYR|C|63|A+ C+ C- D- F D+ C|124|21|13|0
-Adam Sykora|NYR|L|38|D+ C+ C C D+ D+ C|11|3|1|0
-Eeli Tolvanen|NYR|R|17|D C+ D+ D- C- D- C|450|96|100|0
-Joseph Veleno|NYR|C|90|A- D- F D- F C+ C|371|40|46|0
-Mika Zibanejad|NYR|C|93|C+ A+ A B- A B- C|1038|355|484|1
-Sean Durzi|NYR|D|5|B+ B+ C D C|321|32|117|1
-Adam Fox|NYR|D|23|B+ B F D+ S|513|74|376|1
-Vladislav Gavrikov|NYR|D|44|A- B+ A- B+ A|544|45|133|1
-Scott Morrow|NYR|D|60|D- C- C C+ C|58|2|12|0
-Marcus Pettersson|NYR|D|26|F D- C- C- D+|631|21|164|1
-Matthew Robertson|NYR|D|29|B- B- A- A- C-|79|6|12|0
-Braden Schneider|NYR|D|4|B C B- B C|395|20|69|0
-Alberts Smits|NYR|D|12|D D+ B B- D|17|0|0|0
-Dylan Garand|NYR|G|33|A- B B+ B B+|20|0.914|9|0
-Joonas Korpisalo|NYR|G|70|D+ C+ D C- D+|340|0.900|144|0
+Jordan Binnington|STL|G|50|F F F F F|390|0.902|192|0
+Joel Hofer|STL|G|30|A- B+ A S A|145|0.910|75|1
+Jamie Benn|DAL|L|14|F A B+ C B+ A- C|1291|423|588|0
+Colin Blackwell|DAL|C|15|B F F D D+ F C|392|46|64|0
+Oskar Bäck|DAL|C|10|D F D- C D B C|166|10|22|0
+Matt Duchene|DAL|C|95|D A- A B+ A C- C|1195|387|549|1
+Radek Faksa|DAL|C|12|D+ D- F D+ C- A- C|789|96|139|0
+Roope Hintz|DAL|C|24|A+ A- A- A- A A- C|560|201|250|1
+Dylan Hryckowian|DAL|R|46|D+ C- C- C C F C|4|0|0|0
+Justin Hryckowian|DAL|C|49|C- C C+ C+ C C- C|125|18|28|0
+Arttu Hyry|DAL|R|25|D C- D D+ D- B+ C|63|10|9|0
+Wyatt Johnston|DAL|C|53|C- A S A- A- C- C|365|157|153|1
+Joel Kiviranta|DAL|L|22|B D- F B F D- C|380|42|32|0
+David Perron|DAL|L|16|D+ B- C+ C+ C C C|1262|333|482|0
+Mikko Rantanen|DAL|R|96|B- A A+ A- S S C|750|333|491|1
+Jason Robertson|DAL|L|21|C+ A+ A+ A+ A B A+|492|232|303|1
+Tyler Seguin|DAL|C|91|D- B B+ C+ B+ B- D+|1050|372|468|0
+Matthew Seminoff|DAL|R|43|D+ C- C- C C- D+ C|5|0|0|0
+Sam Steel|DAL|C|18|C- D+ C- C- C D+ C|527|63|118|1
+Lian Bichsel|DAL|D|6|D C+ S S F|111|8|12|0
+Kyle Burroughs|DAL|D|28|F F D+ D- D|218|5|17|0
+Kyle Capobianco|DAL|D|20|D C- C- C D+|119|7|13|0
+Thomas Harley|DAL|D|55|B- B C+ B A+|306|42|120|1
+Miro Heiskanen|DAL|D|4|A- B+ D C- A+|586|74|296|1
+Esa Lindell|DAL|D|23|D D+ C+ B+ A+|800|61|193|1
+Nils Lundkvist|DAL|D|5|B- C+ D+ D+ C|274|14|56|0
+Tyler Myers|DAL|D|57|B C+ A+ A+ D-|1171|101|309|1
+Casey DeSmith|DAL|G|1|B- A- A- A A-|231|0.908|102|0
+Jake Oettinger|DAL|G|29|B B+ C+ A- B+|335|0.910|203|1
+Oliver Bjorkstrand|NYR|R|28|C- C C+ C- B- D- C|726|191|236|0
+Jaroslav Chmelar|NYR|R|49|B- D+ D+ F F A+ C|61|6|4|0
+Will Cuylle|NYR|L|50|B- B B- B+ C A C|290|66|63|1
+Pavel Dorofeyev|NYR|R|16|C A+ A- B+ C+ C C+|258|101|64|1
+Tye Kartye|NYR|L|24|D+ C C- C- D C A-|245|37|40|0
+Noah Laba|NYR|C|42|A- D- D+ D+ C A- B-|115|10|23|0
+Alexis Lafrenière|NYR|L|13|C+ B B+ B+ B+ C C|503|136|157|1
+Ryan McLeod|NYR|C|71|A+ C C+ B+ B+ C+ C|416|68|125|1
+J.T. Miller|NYR|C|10|B+ B+ A- B+ A+ B+ A-|980|287|513|1
+Gabe Perreault|NYR|R|94|D C+ B C+ C+ F C|83|21|23|0
+Matt Rempe|NYR|C|73|C- F F D F S C+|103|5|6|0
+Max Sasson|NYR|C|63|A+ C+ C- D- F D+ C|136|22|14|0
+Vladimir Tarasenko|NYR|R|91|D B B+ D- B B- C|918|331|386|0
+Eeli Tolvanen|NYR|R|17|D C+ D+ D- C- D- C|453|96|101|0
+Joseph Veleno|NYR|C|90|A- D- F D- F C+ C|372|40|46|0
+Mika Zibanejad|NYR|C|93|C+ A+ A B- A B- C|1051|361|495|1
+Marc Del Gaizo|NYR|D|27|C- D+ D- F C-|55|2|10|0
+Sean Durzi|NYR|D|5|B+ B C D C-|335|32|121|1
+Adam Fox|NYR|D|23|B+ B F D+ S|526|75|386|1
+Vladislav Gavrikov|NYR|D|44|A- B+ B+ B+ A-|558|47|139|1
+Scott Morrow|NYR|D|60|D- C- C C+ C|71|3|15|0
+Marcus Pettersson|NYR|D|26|F D- D+ C- D+|645|22|166|1
+Matthew Robertson|NYR|D|29|B- B- A- A- D+|91|6|13|0
+Alberts Smits|NYR|D|12|D- D+ B B- D|17|0|0|0
+Dylan Garand|NYR|G|33|B+ B- B- C+ B-|27|0.905|12|0
+Joonas Korpisalo|NYR|G|70|D C- D D+ D|348|0.900|149|0
 Igor Shesterkin|NYR|G|31|A+ A+ A+ A A+|330|0.917|190|1
-Zach Benson|BUF|L|6|C- D C+ B+ B+ D- C|236|39|85|1
-Sam Carrick|BUF|C|10|D+ D D- D+ D- B- B-|409|43|48|0
-Justin Danforth|BUF|R|15|F F F D+ D+ D C|195|31|33|0
-Josh Doan|BUF|R|91|C+ B B+ C+ C+ C+ C|171|42|48|1
-Konsta Helenius|BUF|C|94|D- D+ D+ C C+ D D-|21|2|6|0
-Tyson Kozak|BUF|C|48|B+ F F F D D- C|82|6|9|0
-Peyton Krebs|BUF|C|19|A D+ D+ C+ B- C D-|405|43|103|0
-Jiri Kulich|BUF|C|20|D B C- C- D- C C|94|24|15|0
-Beck Malenstyn|BUF|L|29|S D- F D- F B+ C|289|21|31|0
-Ryan McLeod|BUF|C|71|A+ C+ C+ B+ B+ C+ C|402|67|121|1
-Josh Norris|BUF|C|9|B+ A B+ B C+ B- C|310|111|91|0
-Noah Ostlund|BUF|C|86|D B- B- B- B- F C|93|16|26|1
-Jack Quinn|BUF|R|22|A B- B- C B+ C- C|287|73|101|1
-Tage Thompson|BUF|C|72|A- S A B B+ S C|556|233|204|1
-Jason Zucker|BUF|L|17|D B+ A- C+ B C- C|850|243|229|0
-Louis Crevier|BUF|D|46|A- B+ A+ S F|155|10|23|0
-Rasmus Dahlin|BUF|D|26|A- A+ B C+ A|610|108|345|1
+Anthony Beauvillier|WSH|R|72|A- D+ C- D+ D- D- C|750|150|160|0
+Pierre-Luc Dubois|WSH|C|80|D- B- B- B A A+ C|660|181|271|1
+Ethen Frank|WSH|R|53|A C+ C C D D+ C|96|18|16|0
+Boone Jenner|WSH|C|22|C B C B C+ B C|839|227|214|1
+Jordan Kyrou|WSH|R|25|A- B B- A- B+ D+ C|514|174|220|0
+Ryan Leonard|WSH|R|9|A B+ B- D+ B B- C|122|35|43|0
+Ivan Miroshnichenko|WSH|L|63|C- C+ C- D+ D+ C+ C|67|7|11|0
+Alex Ovechkin|WSH|L|8|F S A- B+ B A- C|1611|933|769|0
+Aliaksei Protas|WSH|L|21|A- B+ B A- B- A C|359|77|120|1
+Ilya Protas|WSH|L|62|F C- C+ B B+ A B+|42|8|19|0
+Justin Sourdif|WSH|C|34|B- C+ C C C C C|118|21|27|0
+Dylan Strome|WSH|C|17|D B- A- C+ A+ B+ C|636|175|300|1
+Alex Tuch|WSH|R|89|B+ A+ A A- B- A+ C|653|221|259|1
+Tom Wilson|WSH|R|43|B+ A A- A B S C|945|214|260|1
+Jakob Chychrun|WSH|D|6|A S A B+ A-|648|126|214|1
+Vincent Desharnais|WSH|D|73|C F A+ A+ C-|241|2|33|0
+Martin Fehérváry|WSH|D|42|B+ C B B- B|418|27|85|1
+Cole Hutson|WSH|D|44|C+ B D- D- B-|52|18|28|0
+Timothy Liljegren|WSH|D|27|B+ C+ C+ C- F|343|22|74|0
+Matt Roy|WSH|D|3|B- B- B B A-|549|32|131|1
+Rasmus Sandin|WSH|D|38|B- C+ F F B-|393|27|123|1
+Jack St. Ivany|WSH|D|29|D- F C- C+ C|75|1|16|0
+Charlie Lindgren|WSH|G|79|F F D- F F|179|0.900|86|0
+Logan Thompson|WSH|G|48|A+ A A+ A- A+|234|0.910|136|1
+Zach Benson|BUF|L|6|C- D+ B- B+ B+ D- C|249|49|95|1
+Sam Carrick|BUF|C|10|D+ D- D- C- D- B- B-|422|43|51|0
+Justin Danforth|BUF|R|15|F F F C- D+ D C|200|31|35|0
+Josh Doan|BUF|R|91|C+ B B+ C+ C+ C+ C|184|47|53|1
+Konsta Helenius|BUF|C|94|D- D+ D C+ C+ D D-|34|5|9|0
+Tyson Kozak|BUF|C|48|B+ F F F D- D- C|92|6|9|0
+Peyton Krebs|BUF|C|19|A D+ D+ C+ B- C D-|418|44|104|0
+Jiri Kulich|BUF|C|20|D B- C- C- D- C C|105|25|18|1
+Beck Malenstyn|BUF|L|29|S D- F D- F B+ C|302|22|33|0
+Josh Norris|BUF|C|9|B+ A B+ B C+ B- C|320|113|95|0
+Noah Ostlund|BUF|C|86|D B- C+ B- B- D- C|93|16|26|1
+Jason Polin|BUF|R|41|D C- D+ C+ C- C- C|17|3|0|0
+Jack Quinn|BUF|R|22|A B- B- C B C- C|299|77|105|1
+Tage Thompson|BUF|C|72|A- S A B+ B+ S C|569|240|212|1
+Jason Zucker|BUF|L|17|D B+ A- C+ B- C C|859|245|232|0
+Louis Crevier|BUF|D|46|A- B+ A+ S F|163|10|24|0
+Rasmus Dahlin|BUF|D|26|A- A+ B+ C+ A|623|111|358|1
 Matt Grzelcyk|BUF|D|24|D+ C F F D+|597|26|161|0
-Zach Metsa|BUF|D|73|D D D D C+|62|2|7|0
-Owen Power|BUF|D|25|B B B A+ B+|350|30|128|1
-Mattias Samuelsson|BUF|D|23|A A- A A A-|317|23|75|1
-Conor Timmins|BUF|D|21|D- C+ B+ B D+|210|6|50|1
-Olen Zellweger|BUF|D|8|A- B D- D- B-|190|19|40|0
-Colten Ellis|BUF|G|92|C+ C- C+ C C-|25|0.895|11|0
-Ukko-Pekka Luukkonen|BUF|G|1|C- B- C- B- B-|206|0.899|101|1
-Alex Lyon|BUF|G|34|C+ B B B+ B|154|0.903|71|0
-Anthony Beauvillier|WSH|R|72|A- D+ C- D+ D- D- C|737|149|158|0
-Pierre-Luc Dubois|WSH|C|80|D- B- B- B A A+ C|647|177|265|1
-Ethen Frank|WSH|R|53|A C+ C C D D+ C|88|16|15|0
-Boone Jenner|WSH|C|22|C B- C B- B- B C|833|222|213|1
-Jordan Kyrou|WSH|R|25|A- B B- A B+ D+ C|509|173|219|0
-Ryan Leonard|WSH|R|9|A- B+ B- D B- B- C|109|31|37|0
-Ivan Miroshnichenko|WSH|L|63|C- C+ C- D+ D+ C+ C|60|7|10|0
-Alex Ovechkin|WSH|L|8|F S A- B B+ A- C|1598|930|764|0
-Aliaksei Protas|WSH|L|21|A B+ B A- B- A C|346|71|113|1
-Ilya Protas|WSH|L|62|F D+ C C+ B A B+|29|4|11|0
-Justin Sourdif|WSH|C|34|B- C+ C C C- C C|105|19|23|0
-Dylan Strome|WSH|C|17|D B- A- C+ A B+ C|623|170|291|1
-Alex Tuch|WSH|R|89|B+ A+ A A- B- A+ C|640|215|254|1
-Tom Wilson|WSH|R|43|A- A A- A B S C|932|212|254|1
-Jakob Chychrun|WSH|D|6|A+ S A B+ A-|645|125|214|1
-Vincent Desharnais|WSH|D|73|C F A+ A+ D+|228|2|27|0
-Martin Fehérváry|WSH|D|42|B+ C B- B- B|405|27|81|1
-Justin Holl|WSH|D|4|F F D+ B- C-|410|16|83|0
-Cole Hutson|WSH|D|44|C+ B D- D- D+|39|12|18|0
-Timothy Liljegren|WSH|D|27|B+ C+ C+ C- F|335|22|73|0
-Matt Roy|WSH|D|3|B- B- B B B+|536|31|126|1
-Rasmus Sandin|WSH|D|38|B- C F F B|382|25|120|1
-Jack St. Ivany|WSH|D|29|D- F C- C+ C-|71|1|15|0
-Charlie Lindgren|WSH|G|79|F F D- F F|178|0.900|85|0
-Clay Stevenson|WSH|G|33|C+ C+ C C- C|11|0.892|5|0
-Logan Thompson|WSH|G|48|A A A B+ A|222|0.910|127|1
-Matty Beniers|SEA|C|10|C B B B B D+ C|356|89|124|1
-Berkly Catton|SEA|C|27|B+ D+ D+ D+ C D C|90|15|21|0
-Curtis Douglas|SEA|C|42|F F D- F D S C|48|1|3|0
-Jordan Eberle|SEA|R|7|D B A- B B D- C|1165|343|457|1
-Jagger Firkus|SEA|R|57|D+ C C C C D- C|1|0|0|0
-Frederick Gaudreau|SEA|C|89|D+ D+ D+ D C D- C|503|76|114|1
-Kaapo Kakko|SEA|R|84|F B- B C+ B+ B+ C|469|90|128|0
-Jared McCann|SEA|L|19|D- A B+ A- B+ C- C|731|207|239|1
-Bobby McMann|SEA|C|74|S A- B C- D+ B+ C|242|67|45|1
-Jacob Melanson|SEA|R|63|C- F D- F D C+ C|45|2|4|0
-Ben Meyers|SEA|C|59|B- D+ D D- D D+ C|150|15|16|0
-Jani Nyman|SEA|R|38|D C D+ D D+ B+ C|45|7|6|0
-Jake O'Brien|SEA|C|44|C- C C C C+ C C|0|0|0|0
-Mackie Samoskevich|SEA|R|11|A C C B C+ D C|180|33|46|0
-Chandler Stephenson|SEA|C|9|A C+ B+ D A C- C|678|120|264|1
-Ryan Winterton|SEA|C|26|B F F F D+ C- C|114|7|19|0
-Matthew Wood|SEA|R|71|D+ C C+ C+ C- B F|102|19|20|0
-Vince Dunn|SEA|D|29|C A C D+ D+|648|91|252|1
-Ryker Evans|SEA|D|41|A- C D+ D D+|201|19|41|1
-Cale Fleury|SEA|D|8|D C- C- C- D|107|2|5|0
-Adam Larsson|SEA|D|6|C B+ B B- B|1037|59|209|1
-Ryan Lindgren|SEA|D|55|C- F D+ D- D+|493|16|95|0
-Josh Mahura|SEA|D|28|D+ D- D D- D|299|12|49|0
-Brandon Montour|SEA|D|62|A S C+ D C-|689|99|244|1
-Ville Ottavainen|SEA|D|46|C+ C+ B+ A C|12|1|1|0
-Joey Daccord|SEA|G|35|C- C- B- C+ C|188|0.903|75|1
-Philipp Grubauer|SEA|G|31|D+ C B B- B-|417|0.908|185|0
-Nikke Kokko|SEA|G|39|B- C- C- C- C-|4|0.875|1|0
-Connor Bedard|CHI|C|98|B- S A- C- A+ D+ C|234|82|139|1
-Tyler Bertuzzi|CHI|L|59|F A- A D+ B- B- C+|591|174|205|1
-Dillon Boucher|CHI|L|36|D C- C- D+ C- B- C|8|0|0|0
-Ryan Donato|CHI|C|8|C B C+ D+ C C- C|593|127|139|0
-Anton Frondell|CHI|C|16|D- C+ C- D B C C|39|8|15|0
-Luke Glendening|CHI|C|23|A- F F F F D- A-|942|85|90|0
-Ryan Greene|CHI|C|20|C D D+ F D+ C- C|111|14|20|0
-Jordan Greenway|CHI|L|12|D- F F F D+ S C|495|57|111|0
-Patrick Kane|CHI|R|88|B- C B+ A A+ F C|1391|510|908|1
-Roman Kantserov|CHI|R|80|B B+ B+ C- C F C|28|15|7|1
-Andrew Mangiapane|CHI|L|26|C C+ C- D D D- C|575|134|131|0
-Oliver Moore|CHI|C|11|B+ D D+ D- B- D+ C|87|8|23|0
-Frank Nazar|CHI|C|91|A+ B B- D B- D C|148|40|45|1
-Landon Slaggert|CHI|L|84|B- F F F D- D C|104|6|11|0
-Cole Smith|CHI|R|22|A- F D- C- F B C|320|28|43|0
-Teuvo Teravainen|CHI|C|86|F B B D+ A- D- F|851|188|376|1
-Bowen Byram|CHI|D|24|A B C+ C- B+|334|44|109|1
-Ian Cole|CHI|D|28|C- F A- B- B-|1018|38|196|0
-Ethan Del Mastro|CHI|D|38|D+ D+ B+ B+ F|63|2|9|0
-Wyatt Kaiser|CHI|D|44|B+ C D D- D-|200|14|31|1
-Kevin Korchinski|CHI|D|14|D- D C- C F|113|6|14|0
-Artyom Levshunov|CHI|D|55|B- C- B C+ D-|114|3|30|1
-Sam Rinzel|CHI|D|6|C+ C C+ B- D|90|6|32|0
-Alex Vlasic|CHI|D|72|B+ C A- A+ C|288|9|67|1
-Drew Commesso|CHI|G|33|B- C C+ C+ B-|7|0.901|4|0
-Spencer Knight|CHI|G|30|B+ A- C B C+|172|0.902|78|1
-Leo Carlsson|ANA|C|91|B B+ A- A A- B+ C|225|68|102|1
-Judd Caulfield|ANA|R|28|C C- B- D+ C+ B+ C|27|5|7|0
-Sam Colangelo|ANA|R|12|F C D+ D- D- B C|63|14|7|0
-Cutter Gauthier|ANA|L|61|A A+ A- B+ B- B- D+|187|85|62|1
-Mikael Granlund|ANA|C|64|C B- A- A- A D C|988|206|478|1
-A.J. Greer|ANA|L|18|C- C+ C B D- A+ C|339|40|47|0
-Alex Killorn|ANA|L|17|C C C B C C+ C|1061|255|329|1
-Jeff Malott|ANA|L|39|B- F F D- D- A+ C|99|7|11|0
-Roger McQueen|ANA|C|95|C+ D+ C- D+ D+ A- B-|23|3|2|0
-Nikita Nesterenko|ANA|C|13|C D D- D- D B- C|88|12|12|0
-Ryan Poehling|ANA|C|25|A D C- C+ C+ B- C|365|57|78|0
-Beckett Sennecke|ANA|R|45|A- B+ B+ B+ A- A- C|107|37|54|1
-Troy Terry|ANA|R|19|C+ C+ B A A- D+ C|499|135|210|1
-Frank Vatrano|ANA|R|77|B- C+ D+ C- D+ C C|710|189|143|0
-Tim Washe|ANA|C|42|C F D- C- D- A- B|70|6|8|0
-Drew Helleson|ANA|D|14|D C- B B- D+|140|7|28|0
+Zach Metsa|BUF|D|73|D D+ D D C|70|3|8|0
+Owen Power|BUF|D|25|B B+ B+ A+ B+|363|32|132|1
+Mattias Samuelsson|BUF|D|23|A A- A A A-|318|25|75|1
+Braden Schneider|BUF|D|4|B C B- B C|408|20|72|1
+Conor Timmins|BUF|D|21|D- C B+ B C-|223|6|52|0
+Olen Zellweger|BUF|D|8|A- B D- D- B-|203|20|45|0
+Colten Ellis|BUF|G|92|C C- C C- C-|32|0.893|16|0
+Ukko-Pekka Luukkonen|BUF|G|1|C- B C- B- B-|212|0.899|105|1
+Alex Lyon|BUF|G|34|C+ B B- B+ B|154|0.903|71|0
+Anthony Cirelli|TBL|C|71|C+ B+ A- A B C B|615|156|208|1
+Conor Geekie|TBL|C|94|C- C- D- D+ F A C-|86|13|9|0
+Zemgus Girgensons|TBL|C|28|B- D D- D- D- B C|880|102|120|0
+Gage Goncalves|TBL|C|93|B- D+ C C+ C C+ C|174|23|39|0
+Yanni Gourde|TBL|C|37|C- C- D+ C+ B- D- C|701|144|235|1
+Jake Guentzel|TBL|C|59|C+ A S A+ A- D C|721|326|374|1
+Brandon Hagel|TBL|L|38|A A A+ S A- C+ C|469|174|222|1
+Pontus Holmberg|TBL|R|29|B D+ D+ C+ D+ C C|253|36|48|0
+Dominic James|TBL|C|17|B+ C- D+ D+ D+ D C|55|7|10|0
+Lucas Mercuri|TBL|C|11|D- C+ C C- D+ A B-|13|4|0|0
+Ilya Mikheyev|TBL|R|95|A+ B C D+ D C+ C|468|105|111|1
+Sam O'Reilly|TBL|R|23|C C+ C C D C+ C|16|4|1|0
+Brayden Point|TBL|C|21|A+ B A A A F C|758|332|380|1
+Scott Sabourin|TBL|R|49|D D- D- D D+ A- C|98|5|13|0
+Jeffrey Viel|TBL|L|25|C+ F D- C- D+ B C|137|7|16|0
+John Carlson|TBL|D|74|B S B+ A- A|1200|179|636|1
+Erik Cernak|TBL|D|81|B- D- A A C+|534|26|106|0
+Max Crozier|TBL|D|24|C- D- B B- C-|83|1|17|1
+Charle-Edouard D'Astous|TBL|D|51|C+ B+ A- B- D|109|11|36|0
+Victor Hedman|TBL|D|77|C A+ A- A+ B+|1200|178|643|0
+Emil Lilleberg|TBL|D|78|C D- B+ B D|176|5|31|0
+Ryan McDonagh|TBL|D|27|D C- C C+ A|1099|89|361|1
+J.J. Moser|TBL|D|90|B D+ D+ D+ A-|379|25|95|1
+Dennis Hildeby|TBL|G|35|B+ B B C+ C+|39|0.900|15|0
+Andrei Vasilevskiy|TBL|G|88|S S S A+ S|627|0.916|383|1
+Mathew Barzal|NYI|C|13|B C B A A+ C C|633|157|391|1
+Mitchell Chaffee|NYI|R|26|F D F D F B- C|129|19|12|0
+Casey Cizikas|NYI|C|53|B D+ D D- D- D C|1018|126|162|0
+Anthony Duclair|NYI|L|11|C+ B+ C+ F D+ C- C|695|172|180|0
+Victor Eklund|NYI|R|38|F D+ D+ B C F C|41|9|10|0
+Pierre Engvall|NYI|L|18|F C- D D D- A- C|386|65|71|0
+Quinn Finley|NYI|L|12|C B- C+ B C C- C|9|4|2|0
+Liam Foudy|NYI|C|43|D+ D+ C- C- C- C- C|105|7|15|0
+Emil Heineman|NYI|L|51|A+ B- C- D D- B- F|188|38|27|1
+Simon Holmstrom|NYI|R|92|B+ A- B C+ C+ B C|319|73|73|1
+Bo Horvat|NYI|C|14|A A B+ A- B B C|916|313|334|1
+Matias Maccelli|NYI|L|63|C+ C+ B- D+ B D C|326|56|129|0
+Kyle MacLean|NYI|C|32|B- F F F F B- C|185|12|17|0
+Jean-Gabriel Pageau|NYI|C|44|C C+ B- C- C+ F C|908|181|235|0
+Ondrej Palat|NYI|L|81|C D+ D+ D- D+ D+ C|945|187|345|0
+Kyle Palmieri|NYI|C|21|D+ B- C D+ B- D+ C|948|280|274|1
+Brayden Schenn|NYI|C|10|C+ B B D+ B B- B+|1142|304|443|1
+Tony DeAngelo|NYI|D|77|B+ B- D- F C-|516|60|214|0
+Isaiah George|NYI|D|36|D F D+ C D|37|1|5|0
+Ben Hutton|NYI|D|71|D+ C+ C B- B-|600|32|114|0
+Matthew Kessel|NYI|D|4|D+ C- B B+ D|127|4|17|0
+Scott Mayfield|NYI|D|24|B F A- A- D-|633|30|112|0
+Adam Pelech|NYI|D|3|B- C+ B+ B C+|682|32|152|1
+Ryan Pulock|NYI|D|6|B+ B+ B- B B|654|56|189|1
+Alexander Romanov|NYI|D|28|D C+ C C C+|372|17|67|0
+Matthew Schaefer|NYI|D|48|A+ A C- C B+|122|36|60|1
+Logan Stanley|NYI|D|8|D- B- S S C-|315|15|57|1
+Ilya Sorokin|NYI|G|30|A A+ B+ A+ A|335|0.915|168|1
+Semyon Varlamov|NYI|G|40|C- B- C+ B B-|637|0.915|294|0
+Morgan Barron|WPG|C|36|A+ C D+ D+ D- A C|363|54|51|0
+Viggo Björck|WPG|C|61|C+ D+ D+ C+ C+ F D|42|3|9|0
+Kyle Connor|WPG|L|81|C+ A+ A A+ A D+ F|737|350|373|1
+Noah Gregor|WPG|L|73|C+ D- D- D- F C C|333|41|39|0
+Alex Iafallo|WPG|L|9|C C C B- C- C- C|702|131|173|0
+Cole Koepke|WPG|L|45|A+ D+ F F F C+ C|199|24|20|0
+Adam Lowry|WPG|C|17|C- D D B- D+ A C|887|134|175|1
+Dawson Mercer|WPG|C|19|D+ C+ B- B- C D- A|452|110|118|1
+Vladislav Namestnikov|WPG|C|7|C D- C- B- C+ D C|862|145|207|0
+Cole Perfetti|WPG|C|91|D- C- C+ B+ B+ D- C|332|71|117|1
+Isak Rosen|WPG|R|27|C+ C- C- F D- D C|80|7|7|0
+Mark Scheifele|WPG|C|55|A- A+ S A+ A+ B+ C|1003|386|565|1
+Gabriel Vilardi|WPG|C|13|D- B+ A+ A- A- B+ C|391|128|143|1
+Tyrel Bauer|WPG|D|77|C D B B- D-|29|1|1|0
+Dylan DeMelo|WPG|D|2|F F D+ D+ A-|740|24|166|1
+Mario Ferraro|WPG|D|38|C- B- C- D D|532|27|95|0
+Haydn Fleury|WPG|D|24|B+ C- B- B F|363|12|39|0
+Josh Morrissey|WPG|D|44|B- A- D D A+|766|96|347|1
+Neal Pionk|WPG|D|4|D- B D+ D- A-|629|52|236|1
+Elias Salomonsson|WPG|D|57|C- D F F C-|56|1|9|0
+Dylan Samberg|WPG|D|54|C C B A- A|324|14|70|1
+Henry Thrun|WPG|D|8|F F C+ C+ F|140|5|20|0
+Nico Daws|WPG|G|35|B B- C+ B- C+|71|0.900|32|0
+Stuart Skinner|WPG|G|74|D+ D- D+ D- D|253|0.901|134|1
+Macklin Celebrini|SJS|C|71|B- S A+ B A+ C- C|193|87|149|1
+Ty Dellandrea|SJS|C|10|C D- F F D B- C|294|17|47|0
+Adam Gaudette|SJS|R|81|B B- C+ D F C- C|390|66|60|0
+Patrick Giles|SJS|R|54|D- D- D D- D A- C|21|1|1|0
+Barclay Goodrow|SJS|C|23|C F F F F B+ C|773|71|121|0
+Collin Graf|SJS|R|51|B+ C B D+ C D+ C|162|29|40|0
+Cam Lund|SJS|C|46|D+ C- D+ D+ D+ C+ C|21|3|2|0
+Mason Marchment|SJS|L|27|D- B+ B+ B+ B A+ C|411|105|148|1
+Michael Misa|SJS|C|77|B- C+ C+ D- C+ D+ C|85|16|23|0
+Zack Ostapchuk|SJS|C|63|A- F F F F A+ B+|159|8|6|0
+Kiefer Sherwood|SJS|L|44|B- B C+ C+ C- C C|372|73|76|1
+Will Smith|SJS|C|2|C A- B+ C B+ D C|186|61|79|1
+Ivar Stenberg|SJS|L|41|C A- A- C B D- D-|42|15|19|1
+Tyler Toffoli|SJS|C|73|D- B B C B- C- C|1011|321|326|0
+Alexander Wennberg|SJS|C|21|B+ B- B+ C+ A- C C|900|123|319|1
+Nolan Allan|SJS|D|5|D+ D D+ D+ D-|60|4|8|0
+Luca Cagnoni|SJS|D|42|F D+ D- F D-|34|2|8|0
+Sam Dickinson|SJS|D|6|B D C- C D+|111|3|19|1
+Michael Kesselring|SJS|D|7|C- B- A A- F|232|12|53|0
+Darnell Nurse|SJS|D|25|A+ B+ A A- C|840|89|244|1
+Dmitry Orlov|SJS|D|9|D B- C+ C- C|992|83|306|1
+Jacob Trouba|SJS|D|65|D+ A- A- B+ C+|945|89|286|1
+Yaroslav Askarov|SJS|G|30|D D- F D- F|90|0.887|36|1
+Eric Comrie|SJS|G|1|D D+ D+ C- D+|103|0.896|45|0
+Alex Nedeljkovic|SJS|G|33|C- C+ D+ D C-|237|0.901|103|0
+Morgan Geekie|BOS|C|39|C- S A C B- B+ C|454|123|138|1
+James Hagens|BOS|C|44|F C- D+ C+ B- D- C|34|9|12|0
+Ivan Ivan|BOS|C|49|F F F D D C C|57|5|6|0
+Tanner Jeannot|BOS|L|84|C+ D D- D D A C|410|58|66|0
+Mark Kastelic|BOS|C|47|B+ C- D D- D- S C|327|36|36|0
+Marat Khusnutdinov|BOS|C|92|B+ C- C D D D- C|208|28|34|0
+Sean Kuraly|BOS|C|52|C+ D- F D- D+ B+ C|665|72|108|0
+Elias Lindholm|BOS|C|28|F B+ B+ C A- C+ C|995|263|411|1
+Fraser Minten|BOS|C|93|B B- C+ B- D+ B C|147|33|29|1
+Casey Mittelstadt|BOS|C|11|C C B C- B C+ C|549|108|193|0
+David Pastrnak|BOS|R|88|D- A A- B+ S C C|867|432|540|1
+JJ Peterka|BOS|R|10|B+ B+ B+ B+ B D C|360|104|123|1
+Matthew Poitras|BOS|C|51|F D D B C D C|103|15|26|0
+Pavel Zacha|BOS|C|18|C A A C A- B+ C|745|165|271|1
+Jonathan Aspirot|BOS|D|45|B- B B+ C C|78|6|12|0
+Will Borgen|BOS|D|17|B D C C C+|406|20|70|1
+Frederic Brunet|BOS|D|42|C- D C- C+ C-|26|1|9|0
+Connor Clifton|BOS|D|75|B F C D+ F|460|17|71|0
+Jordan Harris|BOS|D|43|D- D- F D- D+|172|10|30|0
+Henri Jokiharju|BOS|D|20|D D+ D- D B-|454|21|91|0
+Hampus Lindholm|BOS|D|27|B+ B- A A- B|860|79|266|1
+Mason Lohrei|BOS|D|6|C+ C B- A C-|230|20|67|0
+Charlie McAvoy|BOS|D|73|B+ B+ B+ C+ B-|607|75|310|1
+Nikita Zadorov|BOS|D|91|A B S S B-|833|53|146|1
+Michael DiPietro|BOS|G|30|B- C+ C+ C+ C+|19|0.907|8|0
+Jeremy Swayman|BOS|G|1|B+ B+ A- C- B+|272|0.907|145|1
+Leo Carlsson|ANA|C|91|B B+ A- A A- B+ C|237|73|109|1
+Judd Caulfield|ANA|R|28|C+ B- B- D C B+ C|39|9|9|0
+Sam Colangelo|ANA|R|12|F C- D+ D- D- B C|71|14|8|0
+Cutter Gauthier|ANA|L|61|A A+ A- B+ B- B- D+|199|93|68|1
+Mikael Granlund|ANA|C|64|C B- A- A- A D C|1000|209|481|1
+A.J. Greer|ANA|L|18|C- C C B- D- A+ C|350|40|48|0
+Alex Killorn|ANA|L|17|C+ C C B C- B- C|1073|257|331|1
+Jeff Malott|ANA|L|39|B- F F D- D- A+ C|106|9|11|0
+Nico Myatovic|ANA|L|48|C- D+ D+ C- D+ B- C|13|1|1|0
+Nikita Nesterenko|ANA|C|13|C D D- D- D B- C|100|14|14|0
+Ryan Poehling|ANA|C|25|A D C- B- C+ B- C|377|59|82|0
+Beckett Sennecke|ANA|R|45|A- B+ B+ B+ A- A- C|119|41|60|1
+Troy Terry|ANA|R|19|C+ C+ B A A- D+ C|502|136|210|1
+Frank Vatrano|ANA|R|77|B- C+ D+ C- C- C C|713|189|144|0
+Anton Wahlberg|ANA|C|24|D+ C- C- C C- B+ C|9|0|0|0
+Tim Washe|ANA|C|42|C F D- C- D- A- B|72|6|8|0
+Drew Helleson|ANA|D|14|D C- B B- D|152|8|30|0
 Tyson Hinds|ANA|D|55|D D C C+ D+|23|0|2|0
-Jackson LaCombe|ANA|D|2|A A- B- C+ B+|259|27|120|1
-Tristan Luneau|ANA|D|67|F C C- C B-|43|7|15|1
-Pavel Mintyukov|ANA|D|98|B- C- C- C+ C|229|20|60|1
-Travis Mitchell|ANA|D|34|F D C+ C+ F|23|1|1|0
-Ian Moore|ANA|D|3|A- B- C+ B- D-|79|7|12|0
-Stian Solberg|ANA|D|50|C C+ C C B-|7|3|4|1
+Jackson LaCombe|ANA|D|2|A A- B- C+ B+|271|29|129|1
+Tristan Luneau|ANA|D|67|F C C- C A-|55|8|19|1
+Pavel Mintyukov|ANA|D|98|B- C- C- C+ C|241|20|61|1
+Ian Moore|ANA|D|3|A- C+ B- B- D-|91|7|14|0
+Stian Solberg|ANA|D|50|C+ B- C C B|19|4|10|1
 Laurent Brossoit|ANA|G|31|D+ C- C- C- C-|149|0.908|69|0
-Lukas Dostal|ANA|G|1|D D F D- D-|192|0.895|76|1
-Ville Husso|ANA|G|33|D- D- D- D D-|174|0.898|84|0
-Mikael Backlund|CGY|C|11|C- C+ C C C+ C C|1175|235|380|1
-Jonathan Castagna|CGY|C|38|D+ C+ C- C D C- C|26|4|3|0
-Matt Coronato|CGY|R|27|B C+ C+ C- B D- C|221|52|68|1
-Joel Farabee|CGY|L|86|C C+ B- D+ C D+ C|526|122|146|1
-Morgan Frost|CGY|C|16|B+ C B C B- D+ C|420|80|125|0
-Matvei Gridin|CGY|R|92|D C C- D B D C|66|12|22|1
-Jonathan Huberdeau|CGY|L|10|F C+ B B- B+ C+ D|962|263|544|1
-Adam Klapka|CGY|R|43|B- D+ D- D- D S C|145|17|22|0
-Brennan Othmann|CGY|L|78|D+ D D D- D C- C|53|3|4|0
-Yegor Sharangovich|CGY|C|17|D+ B C D C- C C|467|122|118|1
-Ryan Strome|CGY|C|22|F D+ C+ B B C+ C|945|179|337|0
-Aydar Suniev|CGY|L|61|D+ D D D D+ C+ C|33|4|5|0
-Maxim Tsyplakov|CGY|R|72|F F D- D C B C|142|13|31|0
-Kevin Bahl|CGY|D|7|C C A+ A+ C|313|12|53|1
-Joel Hanley|CGY|D|44|D- D- D F C|328|7|41|0
-Yan Kuznetsov|CGY|D|37|C+ B- B B+ D|86|4|13|1
-Jake Middleton|CGY|D|55|C+ D+ A- B+ C-|410|26|72|0
-Simon Nemec|CGY|D|71|D+ B D- D D+|184|18|45|1
-Brayden Pachal|CGY|D|94|D F B- C D-|177|6|22|0
-Zayne Parekh|CGY|D|19|C- C+ F F D|67|7|14|0
-Zach Whitecloud|CGY|D|28|C- C+ B- C+ C-|428|26|69|1
-Devin Cooley|CGY|G|1|B+ A- B+ B+ A-|50|0.904|18|0
-Dustin Wolf|CGY|G|32|B C B B B-|144|0.901|66|1
-Teddy Blueger|TOR|C|73|D+ D+ C- F C- D+ C|482|62|114|0
-Easton Cowan|TOR|R|53|D+ C C D+ B- C- C|95|20|28|1
-Brandon Duhaime|TOR|L|24|A- F F F F A- C|404|34|41|0
-Dakota Joshua|TOR|C|81|F C- C F F A C|308|52|47|0
-Zack MacEwen|TOR|R|19|F D+ F C+ F A+ B|261|20|20|0
-Kirill Marchenko|TOR|R|86|A+ B+ B+ A- A- B C|309|108|115|1
-Auston Matthews|TOR|C|34|C S A- B+ A A- C|718|442|374|1
-Gavin McKenna|TOR|L|92|B C+ B D+ B- F C|29|8|10|0
-William Nylander|TOR|R|88|A- S A+ B- A C- C|779|303|413|1
-Nick Paul|TOR|L|20|C+ D+ D+ C+ D+ A C|566|107|117|0
-Aatu Räty|TOR|C|26|F D D- D- D- B- C|121|14|15|0
-Jack Roslovic|TOR|C|96|A- B B- B- C C- D+|621|133|187|1
-Colton Sissons|TOR|C|15|B D- D D D B- C|778|104|136|0
-John Tavares|TOR|C|91|B- A+ A+ C+ A- B C|1285|530|667|1
-Miles Wood|TOR|L|18|A D+ D F F B+ C|567|99|97|0
-Nick Blankenburg|TOR|D|3|D+ B- F F C|182|19|40|0
-Oliver Ekman-Larsson|TOR|D|95|D+ B C- D+ C+|1165|156|384|1
-Jake McCabe|TOR|D|22|A- C- C+ C- B|752|41|166|1
-Dakota Mermis|TOR|D|36|D- D D+ D D|99|5|10|0
-Darren Raddysh|TOR|D|43|C- A+ B- C- B+|278|37|127|1
-Morgan Rielly|TOR|D|44|A- B- C+ B- C+|976|100|463|1
-Marshall Rifai|TOR|D|83|D+ C B- C+ C|5|1|0|0
-Troy Stecher|TOR|D|28|B- D- F F D|653|27|113|0
-Chris Tanev|TOR|D|8|F F D C B+|894|37|175|0
-Sergei Bobrovsky|TOR|G|72|F D- D+ D+ D|821|0.912|459|1
-Anthony Stolarz|TOR|G|41|B+ B+ B- B B-|182|0.913|82|0
-Noel Acciari|PHI|C|52|F D- D D F C- C|615|84|65|0
-Denver Barkey|PHI|C|86|C D C B- B F C|69|10|22|0
-Michael Bunting|PHI|L|58|C+ C C+ C+ C+ D+ C|433|110|144|0
-Noah Cates|PHI|L|27|C- C- B- B- B- C+ C|347|63|96|0
-Sean Couturier|PHI|C|14|D C- C B- B A- C|982|220|369|1
-Christian Dvorak|PHI|C|22|B D+ C+ C+ B C- C|644|128|189|1
-Tyson Foerster|PHI|R|71|F A B C C- B+ C|224|67|48|1
-Nikita Grebenkin|PHI|R|17|D D D D D+ B+ C|62|4|10|0
-Cole Knuble|PHI|R|54|C+ C+ C D D F C|16|5|1|0
-Travis Konecny|PHI|R|11|C+ A A- B+ A D+ C|743|231|329|1
-Porter Martone|PHI|R|94|D- C C+ B B A B-|39|8|13|0
-Matvei Michkov|PHI|R|39|D C+ B B B+ D- C+|189|58|77|0
-Owen Tippett|PHI|R|74|S B+ B- C C+ B- C|450|125|120|1
-Trevor Zegras|PHI|C|46|C- B- A- B- A- D+ C|379|98|171|1
-Simon Benoit|PHI|D|44|A D B+ B+ F|369|7|31|0
-Oliver Bonk|PHI|D|59|F C- F D C-|23|2|7|0
-Jamie Drysdale|PHI|D|9|S A- D- F C|325|28|91|1
-David Jiricek|PHI|D|5|F D+ C+ B D-|96|2|13|0
-Rasmus Ristolainen|PHI|D|55|D+ B C+ B+ B|834|60|264|1
-Travis Sanheim|PHI|D|6|A A- B+ A B+|690|69|192|1
-Nick Seeler|PHI|D|24|C+ D- C- C C|483|15|65|0
-Cam York|PHI|D|8|C+ B- D D- B-|331|26|83|1
-Dan Vladar|PHI|G|80|C- B- C- B B|172|0.897|83|1
-Joseph Woll|PHI|G|53|B- B- B- B- C+|132|0.905|68|0
-Macklin Celebrini|SJS|C|71|B- S A+ B- A+ C- C|180|83|131|1
-Igor Chernyshov|SJS|L|92|C- B- B- B C+ C+ C|39|11|12|0
-Ty Dellandrea|SJS|C|10|C D- F F D C+ C|287|17|47|0
-Adam Gaudette|SJS|R|81|B B- C+ D+ F C- C|382|66|60|0
-Barclay Goodrow|SJS|C|23|C- F F F F B+ C|760|70|121|0
-Collin Graf|SJS|R|51|B+ C B C- C D+ C|149|29|37|0
-Cam Lund|SJS|C|46|D C C- D+ C- C+ C|12|2|1|0
-Mason Marchment|SJS|L|27|F B+ B+ B+ B A+ C|400|101|147|1
-Michael Misa|SJS|C|77|B- C+ B- D B- D+ C|75|15|22|0
-Zack Ostapchuk|SJS|C|63|A- F F F F A+ B+|150|8|6|0
-Kiefer Sherwood|SJS|L|44|B- B C+ C+ C- C C|360|68|74|1
-Will Smith|SJS|C|2|C A- B+ C- A- D C|173|51|74|1
-Ivar Stenberg|SJS|L|41|C B B C+ B- D D-|30|9|11|1
-Tyler Toffoli|SJS|C|73|D- B B C B- C- C|999|316|324|0
-Alexander Wennberg|SJS|C|21|B+ B- B+ C+ B+ C C|887|121|310|1
-Nolan Allan|SJS|D|5|C D D D+ D-|59|4|8|0
-Luca Cagnoni|SJS|D|42|D- D+ D- F D|21|1|3|1
-Sam Dickinson|SJS|D|6|B D C- C D|99|2|16|0
-Michael Kesselring|SJS|D|7|C- B- A A F|219|12|48|0
-Darnell Nurse|SJS|D|25|A+ B+ A A- C-|827|89|238|1
-Dmitry Orlov|SJS|D|9|D B- C+ C- C|979|82|300|1
-Eric Pohlkamp|SJS|D|48|C C+ D D C+|11|1|2|0
-Jacob Trouba|SJS|D|65|D+ B+ A B+ C+|932|86|283|1
-Yaroslav Askarov|SJS|G|30|D D- F D- F|82|0.889|33|1
-Alex Nedeljkovic|SJS|G|33|D+ C D+ D C-|230|0.901|97|0
-Joel Armia|LAK|R|40|D- C+ C- D+ D+ B+ C|677|120|122|0
-Quinton Byfield|LAK|R|55|A+ B B B+ B- A+ C|361|81|119|1
-Kevin Fiala|LAK|L|22|D- A- B C+ B C+ C|715|230|303|1
-Erik Haula|LAK|L|56|B- C- C C C D+ C|864|172|214|0
-Samuel Helenius|LAK|C|79|D- D+ D- F F S C|116|10|7|0
-Adrian Kempe|LAK|R|9|S A+ A- B+ B+ B C|734|237|253|1
-Alex Laferriere|LAK|R|14|A+ C C+ B B- C+ C|264|58|70|1
-Scott Laughton|LAK|C|21|C C C- F D C C|766|123|172|0
-Andre Lee|LAK|L|47|D C- D+ D- D- A- C|48|5|5|0
-Trevor Moore|LAK|L|12|A C C- B C+ D C|507|112|144|0
-Artemi Panarin|LAK|L|10|D A- B+ A A+ D- C|850|340|639|1
-Corey Perry|LAK|R|90|F B+ B B- C- A- C|1486|467|508|0
-Alex Turcotte|LAK|C|15|C+ F D- C- C- D+ C|173|14|32|0
-Mats Zuccarello|LAK|R|36|F B B A- A F C|978|237|513|1
-Mikey Anderson|LAK|D|44|D- D- F D- B+|449|23|84|1
-Cody Ceci|LAK|D|5|C+ C C+ B C+|966|53|194|0
-Brandt Clarke|LAK|D|92|C C+ C C- B-|209|18|77|1
-Drew Doughty|LAK|D|8|C A- B C B+|1302|166|555|1
-Brian Dumoulin|LAK|D|2|C- F C+ A- C|812|31|169|0
-Joel Edmundson|LAK|D|6|D+ B B+ A A-|709|38|120|0
-Erik Gustafsson|LAK|D|64|F D+ F D- F|533|49|200|1
+Lukas Dostal|ANA|G|1|D D- F D- D-|198|0.894|79|1
+Ville Husso|ANA|G|33|F D- D- D D-|182|0.898|88|0
+Charlie Coyle|CBJ|C|3|B+ B B C+ B B+ C|1072|223|349|1
+Luca Del Bel Belluz|CBJ|C|93|F D- D D+ C+ D+ C|61|10|16|0
+Adam Fantilli|CBJ|C|19|A+ B B- B- C+ B- C|250|79|80|1
+Conor Garland|CBJ|R|83|B C- C+ D B D- B-|582|135|197|1
+Kent Johnson|CBJ|C|91|C+ C- C C- B D- C|314|67|106|0
+Matthew Knies|CBJ|L|89|C+ A- A C- B+ A C|280|80|108|1
+Ryan Lomberg|CBJ|L|94|B- F F D- D- D- D+|417|35|37|0
+Isac Lundeström|CBJ|C|21|B F F F D C C|425|41|60|0
+Sean Monahan|CBJ|C|23|C- C B- B A- C+ C|931|278|366|1
+Valeri Nichushkin|CBJ|R|43|A C+ B- A B+ A- C|667|158|223|1
+Mathieu Olivier|CBJ|R|24|D B- C C+ D- A- C|333|49|49|0
+Mikael Pyyhtia|CBJ|L|82|F D+ D C- F D- C|89|6|8|0
+Cole Sillinger|CBJ|C|4|B+ D D+ D+ C+ C+ C|407|61|97|0
+Dmitri Voronkov|CBJ|L|10|D+ B B B- C+ S C|234|59|60|0
+Jack Williams|CBJ|C|92|D+ D+ D D D+ D C|27|1|3|0
+Jake Christiansen|CBJ|D|2|D- D- D- D D|183|4|22|0
+Dante Fabbro|CBJ|D|15|D C+ C D+ D-|479|30|81|0
+Erik Gudbranson|CBJ|D|44|C+ C- A+ A F|870|35|106|0
+Denton Mateychuk|CBJ|D|5|B+ B F F B|156|22|35|1
+Ivan Provorov|CBJ|D|9|B A- B B- B+|807|90|231|1
+Damon Severson|CBJ|D|78|C+ A- B C B+|893|87|280|1
+Zach Werenski|CBJ|D|8|A+ A+ B- B- A+|682|144|356|1
+Jet Greaves|CBJ|G|73|A A A- B A|98|0.907|44|1
+Cam Talbot|CBJ|G|33|D- D C- D+ D+|589|0.910|289|0
+Joel Armia|LAK|R|40|D- C+ C- D+ D+ A- C|691|122|123|0
+Quinton Byfield|LAK|R|55|A+ B B B+ B- A+ C|372|85|122|1
+Kevin Fiala|LAK|L|22|D- A- B C+ B C+ C|728|235|304|1
+Erik Haula|LAK|L|56|B- C- C C C+ D+ C|878|173|219|0
+Samuel Helenius|LAK|C|79|D- D+ D- F F S C|118|10|7|0
+Adrian Kempe|LAK|R|9|S S A- B+ B+ B C|748|246|264|1
+Alex Laferriere|LAK|R|14|A C+ B- B B- C+ C|278|69|79|1
+Scott Laughton|LAK|C|21|C C C- F D C C|780|124|173|0
+Andre Lee|LAK|L|47|D C- D+ D- D- A- C|62|7|7|0
+Trevor Moore|LAK|L|12|A C C- B C D C|521|114|144|0
+Artemi Panarin|LAK|L|10|D A- B+ A A+ D- C|864|345|655|1
+Corey Perry|LAK|R|90|F B+ B C+ C- A- C|1492|468|508|0
+Alex Turcotte|LAK|C|15|C+ F D- C C- D+ C|183|16|33|0
+Mats Zuccarello|LAK|R|36|F B- B A- A F C|992|238|518|1
+Mikey Anderson|LAK|D|44|D- D- D- D B|461|24|86|1
+Cody Ceci|LAK|D|5|C+ C C B C+|973|53|195|0
+Brandt Clarke|LAK|D|92|C C+ C C- B-|223|18|84|1
+Drew Doughty|LAK|D|8|C A- B C B|1316|167|556|1
+Brian Dumoulin|LAK|D|2|C- F B- A- C|826|32|174|0
+Joel Edmundson|LAK|D|6|D+ B- A- A B+|723|38|122|0
+Erik Gustafsson|LAK|D|64|F D+ F D- F|542|49|206|1
 Kirill Kirsanov|LAK|D|78|C- C D+ D+ C+|0|0|0|0
-Anton Forsberg|LAK|G|31|B A B+ A- A-|236|0.905|91|0
-Darcy Kuemper|LAK|G|35|B- B- B C+ B|505|0.912|238|1
-Mason Appleton|DET|C|22|C- F D- D- D- C+ C|473|63|89|0
-Viktor Arvidsson|DET|L|33|C+ A- B+ C B- F C-|709|228|234|1
-Michael Brandsegg-Nygård|DET|R|28|D D+ D B- C B- C|41|4|9|0
-J.T. Compher|DET|L|37|B- C- C D- C+ D+ F|678|134|177|1
-Andrew Copp|DET|C|18|B- D- C C B C A+|806|127|228|1
-Kirby Dach|DET|C|17|B C C+ D C A+ C|332|53|91|0
-Alex DeBrincat|DET|R|93|B A A B- B+ F C|723|303|311|1
-Emmitt Finnie|DET|C|58|B C C+ D+ C- C C|109|24|22|1
-Marco Kasper|DET|C|92|B+ D+ D+ D- D C+ C|169|29|30|0
-Keegan Kolesar|DET|R|55|B- F F D+ D A- C|466|45|77|0
-Carter Mazur|DET|L|34|D+ D- D- D C- C C|26|1|4|0
-Michael Rasmussen|DET|C|27|C D- D F D- A- C|480|67|91|0
-Lucas Raymond|DET|L|23|B A- A- B A+ D C|427|134|222|1
-Jacob Bryson|DET|D|78|C+ F F F F|304|6|45|0
-Ben Chiarot|DET|D|8|C+ C+ A+ B+ D|832|50|139|1
-Andreas Englund|DET|D|24|F F C B- D-|222|3|18|0
-Justin Faulk|DET|D|72|A A C+ C- C+|1085|149|358|1
-Albert Johansson|DET|D|20|C+ C- D D+ F|159|6|17|0
-Anton Johansson|DET|D|42|C C+ B- B- D-|27|2|4|0
-Moritz Seider|DET|D|53|C+ A A B+ B+|437|40|216|1
-William Wallinder|DET|D|54|C- C C+ A- C|16|2|4|1
-John Gibson|DET|G|36|C+ B B- C B-|579|0.909|238|1
+Anton Forsberg|LAK|G|31|B+ A B+ A- A-|244|0.906|97|0
+Darcy Kuemper|LAK|G|35|C+ B- B C+ B-|510|0.912|239|1
+Matty Beniers|SEA|C|10|C B+ B B B C- C|369|95|131|1
+Berkly Catton|SEA|C|27|B+ D+ C- D+ C D C|90|15|21|0
+Curtis Douglas|SEA|C|42|F F D- D- D S C|48|1|3|0
+Jordan Eberle|SEA|R|7|D B A- B B+ D- C|1178|350|465|1
+Jagger Firkus|SEA|R|57|D D+ C- C B- F C|14|1|5|0
+Frederick Gaudreau|SEA|C|89|D+ D D+ D- C D- C|516|76|118|1
+Kaapo Kakko|SEA|R|84|D- B- B C+ B+ B C|482|92|135|0
+Jared McCann|SEA|L|19|D- A B+ B+ B+ C- C|736|209|240|1
+Bobby McMann|SEA|C|74|S A- B C- D+ B+ C|252|69|48|1
+Jacob Melanson|SEA|R|63|C- F D- F D- B- C|58|5|6|0
+Ben Meyers|SEA|C|59|B- D+ D F D+ D+ C|161|15|19|0
+Mackie Samoskevich|SEA|R|11|A C C B C+ D C|186|34|48|0
+Chandler Stephenson|SEA|C|9|A C+ B+ D A C- C|691|122|269|1
+Ryan Winterton|SEA|C|26|B F D- D- D+ C C|127|12|22|0
+Matthew Wood|SEA|R|71|D+ C+ B- B- C- B F|115|25|23|0
+Vince Dunn|SEA|D|29|C A C D+ D+|661|94|257|1
+Ryker Evans|SEA|D|41|A- C D+ D D+|212|19|44|1
+Cale Fleury|SEA|D|8|D C- C- C- D-|110|2|5|0
+Adam Larsson|SEA|D|6|C B+ B- B- B|1050|60|211|1
+Ryan Lindgren|SEA|D|55|C- F D+ D D|506|17|97|0
+Josh Mahura|SEA|D|28|D+ D- D D- D+|312|12|51|0
+Brandon Montour|SEA|D|62|A S C+ D C-|702|104|250|1
+Ville Ottavainen|SEA|D|46|C C B A C|13|1|2|0
+Joey Daccord|SEA|G|35|D+ D+ C C C-|193|0.901|75|1
+Philipp Grubauer|SEA|G|31|C- C B B- B-|423|0.907|187|0
+Mikael Backlund|CGY|C|11|C- C+ C C C+ C C|1187|239|385|1
+Jonathan Castagna|CGY|C|38|D+ C D+ D+ D- C- C|38|5|4|0
+Matt Coronato|CGY|R|27|B C+ C+ D+ B D- C|233|55|73|1
+Joel Farabee|CGY|L|86|C C+ B- D+ C D+ C|538|126|149|1
+Morgan Frost|CGY|C|16|B+ C B C B- C- C|432|81|128|0
+Matvei Gridin|CGY|R|92|D C C- D B+ D C|78|15|30|1
+Jonathan Huberdeau|CGY|L|10|F C+ B B- B+ C+ D|969|263|548|1
+Adam Klapka|CGY|R|43|B- D+ D- D- D S C|157|17|24|0
+Yegor Sharangovich|CGY|C|17|D+ B C D C- C C|479|126|119|1
+Ryan Strome|CGY|C|22|F D+ C+ B- B C+ C|957|179|338|0
+Aydar Suniev|CGY|L|61|D D D D C- B- C|40|5|7|0
+Maxim Tsyplakov|CGY|R|72|F F D- D C B C|146|14|31|0
+Kevin Bahl|CGY|D|7|C C A+ A+ C+|313|12|53|1
+Andreas Englund|CGY|D|8|F F C+ C+ F|227|3|19|0
+Joel Hanley|CGY|D|44|D- D- D F C|337|7|41|0
+Yan Kuznetsov|CGY|D|37|C+ B- B B+ D|98|4|15|1
+Jake Middleton|CGY|D|55|C+ C- A- B+ D+|422|29|77|0
+Simon Nemec|CGY|D|71|D+ B D D D+|196|21|50|1
+Zayne Parekh|CGY|D|19|C- C D- D- D+|76|7|16|0
+Zach Whitecloud|CGY|D|28|C- C+ C+ C+ C-|440|26|70|1
+Devin Cooley|CGY|G|1|B A- B+ B B+|54|0.899|19|0
+Dustin Wolf|CGY|G|32|B- C- B- B- C|155|0.901|70|1
+Kirill Zarubin|CGY|G|40|B C C C C|0||0|0
+Noel Acciari|PHI|C|52|F D D D F C- C|622|84|66|0
+Denver Barkey|PHI|C|86|C D+ C B B F C|80|14|29|0
+Alex Bump|PHI|L|20|D+ B- C C- D D+ C|27|5|4|0
+Michael Bunting|PHI|L|58|C+ C+ C+ C+ C+ D+ C|443|112|147|0
+Noah Cates|PHI|L|27|C- C- B- B- B- C+ C|358|65|100|0
+Sean Couturier|PHI|C|14|D C- C B- B A- C|993|221|371|1
+Christian Dvorak|PHI|C|22|B C- B- C+ B C- C|655|133|192|1
+Tyson Foerster|PHI|R|71|F A B- C+ D+ B+ C|235|71|49|1
+Nikita Grebenkin|PHI|R|17|D+ D D D D+ B+ C|62|4|10|0
+Cole Knuble|PHI|R|54|B- C+ C+ C- C- F C|26|7|6|0
+Travis Konecny|PHI|R|11|C+ A A- B+ A D+ C|754|233|330|1
+Porter Martone|PHI|R|94|D- C C B- B A B-|47|8|16|0
+Matvei Michkov|PHI|R|39|D C+ B B B+ D- C+|199|62|80|0
+Owen Tippett|PHI|R|74|S B+ B- C C B- C|457|128|120|1
+Trevor Zegras|PHI|C|46|C- B- A- B A- D+ C|390|100|173|1
+Simon Benoit|PHI|D|44|A D B+ B+ F|377|7|35|0
+Oliver Bonk|PHI|D|59|F D+ F D+ C-|29|2|8|0
+Jamie Drysdale|PHI|D|9|S B+ D- F C|336|28|96|1
+David Jiricek|PHI|D|5|F D+ C+ B- D-|98|2|13|0
+Rasmus Ristolainen|PHI|D|55|D+ B- C+ B B+|845|60|265|1
+Travis Sanheim|PHI|D|6|A A- B+ A- B|701|69|194|1
+Nick Seeler|PHI|D|24|C+ D- C- C C-|490|15|65|0
+Cam York|PHI|D|8|C+ C+ D D B-|342|26|84|1
+Dan Vladar|PHI|G|80|C- B- C B+ B|173|0.897|83|0
+Joseph Woll|PHI|G|53|B- B- B- B- C+|141|0.905|72|1
+Mason Appleton|DET|C|22|C- D- D- D- D- C+ C|473|63|89|0
+Viktor Arvidsson|DET|L|33|C+ A B+ C B- F C-|719|229|239|1
+Michael Brandsegg-Nygård|DET|R|28|D D+ D B- C B- C|55|6|12|0
+J.T. Compher|DET|L|37|B- C- C D C+ D+ F|692|137|183|1
+Andrew Copp|DET|C|18|B- D C C B C A+|820|132|233|1
+Kirby Dach|DET|C|17|B C C+ D C+ A+ C|346|54|99|0
+Nate Danielson|DET|C|29|C- D- D- F C- C+ C|53|3|7|0
+Alex DeBrincat|DET|R|93|B A A B- B+ F C|737|309|317|1
+Emmitt Finnie|DET|C|58|B C C+ D+ C- C+ C|123|26|26|1
+Dylan James|DET|L|70|D+ C C C- C D+ C|2|0|0|0
+Marco Kasper|DET|C|92|B+ D+ D+ D- D C+ C|183|33|33|0
+Keegan Kolesar|DET|R|55|B- F F D+ D A- C|480|48|79|0
+Carter Mazur|DET|L|34|D+ F F D- D+ C C|38|2|5|0
+Michael Rasmussen|DET|C|27|C D- D F D- A- C|484|67|91|0
+Lucas Raymond|DET|L|23|B A- A- B A+ D- C|441|139|232|1
+Ben Chiarot|DET|D|8|C+ B- A B+ D-|842|52|140|1
+Simon Edvinsson|DET|D|77|C+ B- A A B+|186|20|46|1
+Justin Faulk|DET|D|72|A A C+ C- C+|1099|153|362|1
+Albert Johansson|DET|D|20|C+ C- D+ D+ F|173|8|19|0
+Anton Johansson|DET|D|42|B- C+ B- B- D-|39|3|4|0
+Moritz Seider|DET|D|53|C+ A A- B+ B+|451|41|224|1
+William Wallinder|DET|D|54|C C- C+ B+ C|25|2|7|0
 Samuel Montembeault|DET|G|32|D- D- D- D- D-|231|0.896|90|0
-Daniil Tarasov|DET|G|80|C C+ D+ D C-|110|0.900|36|0
-Charlie Coyle|CBJ|C|3|B+ B B C+ B B+ C|1057|214|345|1
-Luca Del Bel Belluz|CBJ|C|93|F D- D D+ C D+ C|46|6|10|0
-Adam Fantilli|CBJ|C|19|A+ B B- B- B- B- C|238|74|78|1
-Conor Garland|CBJ|R|83|B C- C+ D B D- B-|571|134|191|1
-Kent Johnson|CBJ|C|91|C+ D+ C C B+ D- C|299|62|100|0
-Matthew Knies|CBJ|L|89|C+ A- A C- B+ A C|265|74|102|1
-Ryan Lomberg|CBJ|L|94|C+ F F D- D- D- D+|415|35|37|0
-Isac Lundeström|CBJ|C|21|B F F F D C- C|411|39|57|0
-Sean Monahan|CBJ|C|23|C- C B- B A- C+ C|916|277|362|1
-Valeri Nichushkin|CBJ|R|43|A B- B- A B A- C|652|156|213|1
-Mathieu Olivier|CBJ|R|24|D B- C- C+ D- A- C|333|49|49|0
-Mikael Pyyhtia|CBJ|L|82|D- C- D+ C- F D- C|75|6|6|0
-Cole Sillinger|CBJ|C|4|B+ D D+ C- B- C C|392|56|94|0
-Dmitri Voronkov|CBJ|L|10|D+ B B B- C+ S C|227|59|58|0
-Jack Williams|CBJ|C|92|D C- C- C+ C- D+ C|12|0|2|0
-Jake Christiansen|CBJ|D|2|D- D- D- D D|175|4|20|0
-Dante Fabbro|CBJ|D|15|D B- C D+ D|466|30|79|0
-Erik Gudbranson|CBJ|D|44|C+ C- A A F|860|35|106|0
-Denton Mateychuk|CBJ|D|5|B+ B F F B|142|21|30|1
-Ivan Provorov|CBJ|D|9|B A- B B- A-|792|88|228|1
-Damon Severson|CBJ|D|78|B- A- B+ C+ B+|878|84|275|1
-Zach Werenski|CBJ|D|8|A+ A+ B- B- A+|667|141|348|1
-Jet Greaves|CBJ|G|73|A A A- B+ A|88|0.909|38|1
-Cam Talbot|CBJ|G|33|D D+ C C- D+|582|0.911|286|0
-Justin Brazeau|PIT|R|16|D- B- B- D D+ A C|169|34|30|0
-Atley Calvert|PIT|C|84|D+ C- C C C C+ C|3|0|0|0
-Egor Chinakhov|PIT|R|59|A+ B+ B- D+ C C C|266|58|62|0
-Sidney Crosby|PIT|C|87|B+ S S A- A+ C C|1447|660|1118|1
-Connor Dewar|PIT|C|19|B+ D D B- D- F C|343|40|50|0
-Avery Hayes|PIT|R|85|D C+ C- D D D C|22|5|0|0
-Ben Kindel|PIT|C|81|B- C+ C+ C- C+ F C|101|22|27|1
-Ville Koivunen|PIT|R|41|D D- D B- B- D C|70|5|18|0
-Hendrix Lapierre|PIT|C|22|B F D- C C D+ C|180|17|40|0
-Blake Lizotte|PIT|C|46|C+ D+ D+ C D+ F C|461|56|96|0
-Evgeni Malkin|PIT|C|71|D- A- A- B+ A+ A C|1292|542|888|1
-Rutger McGroarty|PIT|R|2|C D+ D C C- B- C|43|5|8|0
-Tommy Novak|PIT|C|18|D+ C B- B C+ D+ C|312|75|103|1
-Rickard Rakell|PIT|R|67|B A- A- B- B D+ C|888|269|313|1
-Nick Robertson|PIT|L|14|B B C- D- F F C-|254|55|40|0
-Bryan Rust|PIT|R|17|B+ A A B+ B+ C- C|718|235|272|1
-Elmer Soderblom|PIT|L|25|C C- D C D A+ C|112|16|17|0
-Declan Carlile|PIT|D|72|C- C- C- C- F|70|5|6|0
-Samuel Girard|PIT|D|49|C D+ F F B+|632|41|211|1
-Erik Karlsson|PIT|D|65|S A+ D- D- B+|1186|218|740|1
-Kaedan Korczak|PIT|D|6|C+ D- C- C+ B|182|4|46|0
-Kris Letang|PIT|D|58|B B+ C- D C+|1262|181|638|1
-Spencer Stastney|PIT|D|24|A- F F D- D+|135|4|18|0
-Trevor van Riemsdyk|PIT|D|57|C+ F C B- B-|763|28|134|1
-Sergei Murashov|PIT|G|1|B- C- D+ C- D+|16|0.889|4|0
-Arturs Silovs|PIT|G|37|D- F D F D-|74|0.883|33|1
-Arshdeep Bains|VAN|L|13|C- F D- F D+ D C|66|4|7|0
-Brock Boeser|VAN|R|6|D- A B+ D+ B+ C+ C|659|234|277|1
-Filip Chytil|VAN|C|77|D C- C- C+ D+ B C|420|84|96|1
-Paul Cotter|VAN|L|47|A- C+ D+ F F B+ C|325|52|40|0
-Jake DeBrusk|VAN|L|74|A+ B- B D- C+ C- C|656|198|174|1
-Brendan Gallagher|VAN|R|7|B D+ C- C C D- C-|932|246|244|0
-Linus Karlsson|VAN|C|94|C- C- C+ D+ C- D+ C|136|24|29|0
-Jonathan Lekkerimäki|VAN|R|88|F C+ C+ F C+ F C|67|12|16|0
-Ty Mueller|VAN|C|39|D C- C- D D+ D C|14|1|0|0
-Drew O'Connor|VAN|L|18|B+ C- C- D- D- A C|353|54|56|1
-Liam Ohgren|VAN|L|92|B C- D F D- D C|126|18|19|0
-Elias Pettersson|VAN|C|40|B B B D+ A D+ D+|569|206|325|1
-Jacob Quillan|VAN|C|62|C- D- D- F C- C+ C|33|1|5|0
-Cole Reinhardt|VAN|L|29|B+ C D+ F F B- C|84|10|8|0
-Marco Rossi|VAN|C|23|D- B B+ C B+ F C|263|63|84|1
-Chase Wouters|VAN|C|21|D+ C C C C D C|2|0|0|0
+Michal Postava|DET|G|35|A- B B B+ B+|10|0.929|6|0
+Daniil Tarasov|DET|G|80|D+ C- D- D- D|116|0.896|36|1
+Atley Calvert|PIT|C|84|D+ C+ C C- C- C+ C|13|3|2|0
+Egor Chinakhov|PIT|R|59|A+ B+ B- D+ C C+ C|266|58|62|0
+Sidney Crosby|PIT|C|87|B+ S S A- A+ C C|1460|668|1121|1
+Connor Dewar|PIT|C|19|B+ D D B- D+ F C|356|40|56|0
+Ben Kindel|PIT|C|81|B- C+ C+ C- B- F C|114|24|33|1
+Ville Koivunen|PIT|R|41|D D- D+ C+ B D C|83|6|25|0
+Hendrix Lapierre|PIT|C|22|B F D- C- C D+ C|190|19|40|0
+Blake Lizotte|PIT|C|46|C+ D+ D+ C D+ F C|468|57|98|0
+Evgeni Malkin|PIT|C|71|D- A- A- B+ A+ A C|1302|544|896|1
+Rutger McGroarty|PIT|R|2|C C- D+ C C- B C|56|10|12|0
+Tommy Novak|PIT|C|18|D+ C C+ B C+ D+ C|325|79|105|1
+Rickard Rakell|PIT|R|67|B A- A- B- B D+ C|896|271|315|1
+Nick Robertson|PIT|L|14|B B C- D- D- F C-|263|55|45|0
+Bryan Rust|PIT|R|17|B A A B B+ C C|731|236|276|1
+Elmer Soderblom|PIT|L|25|C C D C D- A+ C|117|19|18|0
+Bill Zonnon|PIT|R|23|C- C C C- C+ C+ C|5|0|2|0
+Nick Blankenburg|PIT|D|77|D+ B- F F C|186|20|41|0
+Declan Carlile|PIT|D|72|C- D+ C- C- F|80|5|9|0
+Samuel Girard|PIT|D|49|C- D+ F F B+|642|42|213|1
+Erik Karlsson|PIT|D|65|S A+ D- D- B|1199|221|748|1
+Kaedan Korczak|PIT|D|6|C+ F C- C+ B-|195|4|49|1
+Kris Letang|PIT|D|58|B B+ C- D C+|1275|181|642|1
+Spencer Stastney|PIT|D|24|A- F F D- D+|145|6|19|0
+Trevor van Riemsdyk|PIT|D|57|C+ F C B- C+|770|28|135|0
+Sergei Murashov|PIT|G|1|C+ C- D+ C- D+|22|0.889|7|0
+Arturs Silovs|PIT|G|37|D- F D F D-|81|0.881|36|1
+Teddy Blueger|TOR|C|73|D+ D+ C- F C- D+ C|495|62|115|0
+Easton Cowan|TOR|R|53|D+ C C D+ C+ C- C|108|23|31|1
+Brandon Duhaime|TOR|L|24|A- F F F F A- C|417|37|41|0
+Dakota Joshua|TOR|C|81|F C- C F F A C|320|52|48|0
+Zack MacEwen|TOR|R|19|F D+ F C+ F A+ B|264|20|20|0
+Kirill Marchenko|TOR|R|86|A+ B+ B+ A- A- B C|322|109|120|1
+Auston Matthews|TOR|C|34|C S A- B+ A A- C|731|446|376|1
+Gavin McKenna|TOR|L|92|B+ C+ B D B- F C|40|10|14|0
+William Nylander|TOR|R|88|A- S A+ B- A C- C|792|304|420|1
+Nick Paul|TOR|L|20|C+ D+ D+ C+ D+ A C|579|109|118|0
+Jack Roslovic|TOR|C|96|A- B B- B- C C- D+|634|136|188|1
+Colton Sissons|TOR|C|15|B D- D D D B- C|791|106|137|0
+John Tavares|TOR|C|91|B- A+ A+ C+ A- B C|1298|534|671|1
+Miles Wood|TOR|L|18|A D+ D F F B+ C|567|99|97|0
+Ben Danford|TOR|D|38|D+ D+ D+ C- C-|6|0|1|0
+Oliver Ekman-Larsson|TOR|D|95|D+ B C D+ C|1174|156|387|1
+Jake McCabe|TOR|D|22|A- C- C+ C- B-|765|41|167|1
+Dakota Mermis|TOR|D|36|D- D D+ D D|105|5|11|0
+Darren Raddysh|TOR|D|43|C- A+ C+ C- B|291|38|131|1
+Morgan Rielly|TOR|D|44|A- B- B- B- C|989|101|467|1
+Marshall Rifai|TOR|D|83|D+ C B- C+ C+|5|1|0|0
+Troy Stecher|TOR|D|28|B- F F F D|666|27|114|0
+Chris Tanev|TOR|D|8|F F D C B+|897|37|176|0
+Sergei Bobrovsky|TOR|G|72|F D- D+ D+ D|827|0.911|459|1
+Anthony Stolarz|TOR|G|41|B+ A- B- B B-|189|0.913|84|0
+Connor Bedard|CHI|C|98|B- S A- C- A D+ C|234|82|139|1
+Tyler Bertuzzi|CHI|L|59|F A- A D+ B- B C+|601|177|205|1
+Dillon Boucher|CHI|L|36|D C- C- D+ C- B- C|10|0|1|0
+Ryan Donato|CHI|C|8|C B C+ D+ C C- C|603|129|141|0
+Anton Frondell|CHI|C|16|F C+ C- D B- C C|49|10|16|1
+Luke Glendening|CHI|C|23|A- F F F F D- A-|952|85|90|0
+Ryan Greene|CHI|C|20|C D C- F C- C C|118|15|23|0
+Jordan Greenway|CHI|L|12|D- F F F D+ S C|505|57|112|0
+Patrick Kane|CHI|R|88|B- C B+ A S F C|1392|510|908|1
+Roman Kantserov|CHI|R|80|B+ B+ B+ C- C+ F C|38|15|12|1
+Andrew Mangiapane|CHI|L|26|C C+ C- D D D C|584|135|131|0
+Oliver Moore|CHI|C|11|B+ D D+ D- B- D+ C|96|11|25|0
+Frank Nazar|CHI|C|91|A+ B B- D B- D C|158|43|49|1
+Cole Smith|CHI|R|22|A- F D- C- F B C|330|28|45|0
+Teuvo Teravainen|CHI|C|86|F B B D+ A- D- F|861|190|378|0
+Bowen Byram|CHI|D|24|A B C+ C- B|334|44|109|1
+Ian Cole|CHI|D|28|D+ F A- B C+|1028|38|197|0
+Ethan Del Mastro|CHI|D|38|D+ D+ B B+ F|72|2|10|0
+Wyatt Kaiser|CHI|D|44|B+ C D D- D-|210|14|34|1
+Kevin Korchinski|CHI|D|14|D- D- C- C F|114|6|14|0
+Artyom Levshunov|CHI|D|55|B- C- B C D-|123|4|32|1
+Sam Rinzel|CHI|D|6|C C C+ C+ D-|100|8|33|0
+Alex Vlasic|CHI|D|72|B+ C B A+ C|298|9|71|1
+Drew Commesso|CHI|G|33|B- C C+ C+ C+|13|0.905|5|0
+Spencer Knight|CHI|G|30|B- B D+ C+ C-|178|0.900|79|1
+Arshdeep Bains|VAN|L|13|C- D- D- F D D C|70|5|7|0
+Brock Boeser|VAN|R|6|D- A B+ D+ B+ C+ C|671|236|280|1
+Filip Chytil|VAN|C|77|D+ C- C- C+ D+ B C|420|84|96|1
+Paul Cotter|VAN|L|47|A- C+ D+ F F B+ C|337|52|40|0
+Jake DeBrusk|VAN|L|74|A+ B- B D- C C C|657|198|175|1
+Trey Fix-Wolansky|VAN|R|64|C- C C- C- C D C|28|4|2|0
+Brendan Gallagher|VAN|R|7|B D+ C- C C- D- C-|939|249|244|0
+Linus Karlsson|VAN|C|94|C C- C+ D+ C C- C|148|25|33|0
+Jonathan Lekkerimäki|VAN|R|88|F B- C+ F C F C|79|16|17|0
+Ty Mueller|VAN|C|39|D D+ C- D C+ D C|26|1|6|0
+Drew O'Connor|VAN|L|18|B+ C- C- D- D- A C|365|58|58|1
+Liam Ohgren|VAN|L|92|B C- D F D D C|138|22|24|0
+Elias Pettersson|VAN|C|40|B B B D+ A+ D+ D+|572|207|326|1
+Jacob Quillan|VAN|C|62|C D- D- F D+ B- C|45|2|6|0
+Cole Reinhardt|VAN|L|29|B+ C D+ F F B- C|88|10|8|0
+Marco Rossi|VAN|C|23|D- B B+ C B+ F C|275|66|92|1
+Akil Thomas|VAN|C|44|D D D D- D C- C|32|4|3|0
+Chase Wouters|VAN|C|21|D+ D+ D+ D+ D+ D+ C|14|0|1|0
 Guillaume Brisebois|VAN|D|55|D+ D+ D- D C-|36|1|3|0
-Zeev Buium|VAN|D|8|B+ D+ F D- D+|105|9|27|1
-Cameron Crotty|VAN|D|51|D- D C+ B D+|16|0|1|0
-Filip Hronek|VAN|D|17|B- B+ D D- C+|563|50|256|1
-Kirill Kudryavtsev|VAN|D|59|D D+ D D C+|6|0|2|0
-Jamie Oleksiak|VAN|D|4|C+ C+ A+ S D+|786|47|122|1
-Elias Pettersson|VAN|D|25|B+ B- C- D+ F|127|7|10|0
-Luke Schenn|VAN|D|2|F F A B F|1140|45|171|0
-Tom Willander|VAN|D|5|B+ D D- D- F|96|5|20|1
+Zeev Buium|VAN|D|8|B+ D+ D- D- D+|105|9|27|1
+Cameron Crotty|VAN|D|51|D- D C+ B D+|17|0|1|0
+Filip Hronek|VAN|D|17|B- B+ D D- C+|575|51|260|1
+Kirill Kudryavtsev|VAN|D|59|D- D- D D C+|18|0|4|0
+Jamie Oleksiak|VAN|D|4|C+ C+ A+ S D+|798|47|124|1
+Elias Pettersson|VAN|D|25|B B- C- D+ F|139|8|11|0
+Luke Schenn|VAN|D|2|F D- A- B F|1152|47|171|0
+Tom Willander|VAN|D|5|B+ D D- D- F|107|5|23|1
 Thatcher Demko|VAN|G|35|C C C D+ C-|262|0.909|134|0
-Kevin Lankinen|VAN|G|32|F F F F F|221|0.895|82|1
-Leevi Meriläinen|VAN|G|31|D- D- F F F|55|0.885|20|0
+Kevin Lankinen|VAN|G|32|F F F F F|227|0.895|83|0
+Leevi Meriläinen|VAN|G|31|D- F F F F|63|0.885|22|1
